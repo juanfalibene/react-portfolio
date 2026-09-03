@@ -51,7 +51,7 @@ const Code = () => {
       if (e.currentTarget.setPointerCapture) {
         try {
           e.currentTarget.setPointerCapture(e.pointerId);
-        } catch (err) {}
+        } catch (err) { }
       }
     }
   };
@@ -93,7 +93,7 @@ const Code = () => {
       ) {
         try {
           e.currentTarget.releasePointerCapture(e.pointerId);
-        } catch (err) {}
+        } catch (err) { }
       }
     }
   };
@@ -106,9 +106,8 @@ const Code = () => {
   return (
     <div className='hero-data' id='update'>
       <div
-        className={`hero-update-modal hero-update-modal--draggable ${
-          isDragging ? "is-dragging" : ""
-        }`}
+        className={`hero-update-modal hero-update-modal--draggable ${isDragging ? "is-dragging" : ""
+          }`}
         style={{
           transform: `translate3d(${position.x}px, ${position.y}px, 0)`,
         }}
@@ -123,15 +122,17 @@ const Code = () => {
           title='Drag window • Double click to center'
           onDoubleClick={handleResetPosition}
         >
-          <ul className='code-nav-buttons'>
-            <li
+          <div className='code-nav-buttons' aria-label='Window controls'>
+            <button
+              type='button'
               className='code-nav-button'
               onClick={handleResetPosition}
+              aria-label='Reset position'
               title='Reset position'
-            ></li>
-            <li className='code-nav-button'></li>
-            <li className='code-nav-button'></li>
-          </ul>
+            ></button>
+            <span className='code-nav-button' aria-hidden='true'></span>
+            <span className='code-nav-button' aria-hidden='true'></span>
+          </div>
 
           <div className='code-avatar-center'>
             {currentAbout.map((info) => (
@@ -183,7 +184,7 @@ const Code = () => {
               <a
                 href='https://juanfalibene.com/writing/#/archive'
                 target='_blank'
-                rel='noreferrer noopenner'
+                rel='noreferrer noopener'
                 className='next-value number-archive'
               >
                 <mark className='number-mark'>75</mark>
@@ -198,7 +199,7 @@ const Code = () => {
             </span>
             <span className='prop'>
               lastUpdate:{" "}
-              <mark className='date-mark next-value'>"10-08-2026"</mark>
+              <mark className='date-mark next-value'>"03-09-2026"</mark>
             </span>
             <span className='operator'>{`}`}</span>
           </pre>

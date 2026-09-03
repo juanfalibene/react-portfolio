@@ -439,6 +439,10 @@ export const faqs_es = [
 // Blog Links
 export const blog_links_es = [
   {
+    title: "Rediseño integral y desarrollo a medida para portfolio fotográfico",
+    link: "https://juanfalibene.com/writing/#/post/id=2001&category=trabajo-cotidiano",
+  },
+  {
     title: "Mantenimiento WordPress: el trabajo invisible detrás de una web",
     link: "https://juanfalibene.com/writing/#/post/id=1950&category=trabajo-cotidiano",
   },
@@ -470,11 +474,11 @@ export const blog_links_es = [
   /*{
     title: "Autocompletado con IA de Windsurf",
     link: "https://juanfalibene.com/writing/#/post/id=837&category=nota",
-  },
+  },*/
   {
     title: "Explorando Python y Automatización",
     link: "https://juanfalibene.com/writing/#/post/id=776&category=reflexion",
-  },*/
+  },
   {
     title: "Probando GPT o3-mini-high",
     link: "https://juanfalibene.com/writing/#/post/id=756&category=nota",

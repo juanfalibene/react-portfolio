@@ -30,9 +30,9 @@ export default function Footer() {
 
           {/* Col 1: Quick Links */}
           <div className='footer-col'>
-            <h4 className='footer-col-title'>
+            <h3 className='footer-col-title'>
               {language === "en" ? "Quick Links" : "Quick Links"}
-            </h4>
+            </h3>
             <ul className='footer-col-list'>
               <li>
                 <Link to='/services' className='footer-link'>
@@ -49,9 +49,9 @@ export default function Footer() {
 
           {/* Col 2: Profesional */}
           <div className='footer-col'>
-            <h4 className='footer-col-title'>
+            <h3 className='footer-col-title'>
               {language === "en" ? "Professional" : "Profesional"}
-            </h4>
+            </h3>
             <ul className='footer-col-list'>
               <li>
                 <a
@@ -78,9 +78,9 @@ export default function Footer() {
 
           {/* Col 3: Intereses */}
           <div className='footer-col'>
-            <h4 className='footer-col-title'>
+            <h3 className='footer-col-title'>
               {language === "en" ? "Interests" : "Intereses"}
-            </h4>
+            </h3>
             <ul className='footer-col-list'>
               <li>
                 <a
@@ -107,9 +107,9 @@ export default function Footer() {
 
           {/* Col 4: Side Projects */}
           <div className='footer-col'>
-            <h4 className='footer-col-title'>
+            <h3 className='footer-col-title'>
               {language === "en" ? "Side Projects" : "Side Projects"}
-            </h4>
+            </h3>
             <ul className='footer-col-list'>
               <li>
                 <a
@@ -136,9 +136,9 @@ export default function Footer() {
 
           {/* Col 5: Build / Source — GitHub first, then React icon + heart */}
           <div className='footer-col'>
-            <h4 className='footer-col-title'>
+            <h3 className='footer-col-title'>
               {language === "en" ? "About This Site" : "Esta Web"}
-            </h4>
+            </h3>
             <ul className='footer-col-list'>
               <li>
                 <a

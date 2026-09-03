@@ -30,12 +30,11 @@ const Services = ({ compact = false }) => {
       <section id='services' className='services-section section-wrapper'>
         <div className='content-box'>
           <h2 className='section-title'>{t("services")}</h2>
-          <div className='services-grid' role='list' aria-label={t("services")}>
+          <div className='services-grid' aria-label={t("services")}>
             {currentServices.map((service) => (
               <article
                 key={service.id}
                 className='service-card'
-                role='listitem'
               >
                 <span className='service-card-number' aria-hidden='true'>
                   {String(service.id).padStart(2, "0")}
@@ -86,12 +85,11 @@ const Services = ({ compact = false }) => {
         </div>
 
         {/* Service Cards Grid */}
-        <div className='services-grid' role='list' aria-label={t("services")}>
+        <div className='services-grid' aria-label={t("services")}>
           {currentServices.map((service) => (
             <article
               key={service.id}
               className='service-card'
-              role='listitem'
             >
               <span className='service-card-number' aria-hidden='true'>
                 {String(service.id).padStart(2, "0")}

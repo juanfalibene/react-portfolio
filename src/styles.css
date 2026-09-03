@@ -535,7 +535,7 @@ section.intro {
   pointer-events: none;
 }
 
-ul.code-nav-buttons {
+.code-nav-buttons {
   display: flex;
   flex-direction: row;
   gap: var(--spacing-2xs);
@@ -550,6 +550,10 @@ ul.code-nav-buttons {
   border-radius: var(--radius-full);
   cursor: pointer;
   transition: transform 120ms ease;
+  border: none;
+  padding: 0;
+  display: inline-block;
+  outline-offset: 2px;
 }
 
 .code-nav-button:hover {
@@ -592,6 +596,16 @@ ul.code-nav-buttons {
   pointer-events: none;
 }
 
+.theme-dark .hero-update-modal {
+  background-color: #181a1d;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.theme-light .hero-update-modal {
+  background-color: #f1f3f5;
+  border-color: rgba(0, 0, 0, 0.12);
+}
+
 .code-text pre {
   word-wrap: break-word;
   white-space: pre-wrap;
@@ -608,33 +622,38 @@ ul.code-nav-buttons {
   display: table;
 }
 
+/* Default / Dark Theme Colors (WCAG AA > 4.5:1) */
 .code-text span.operator {
-  color: #e6cd69;
+  color: #facc15;
 }
 
 .code-text span.prop {
-  color: #54b5db;
+  color: #38bdf8;
   margin-left: var(--spacing-2xs);
 }
 
 .code-text span.prop mark {
   background: none;
-  color: #9f74c4;
+  color: #c084fc;
 }
 
 .code-text span.prop mark.operator-mark {
-  color: #e6cd69;
+  color: #facc15;
 }
 
 .code-text span.prop mark.boolean-mark {
-  color: #236c99;
+  color: #4ade80;
+}
+
+.code-text span.prop mark.date-mark {
+  color: #f472b6;
 }
 
 .code-text span.prop mark.next-value::after,
 .next-value::after {
   content: ",";
   font-size: inherit;
-  color: var(--secondary-color);
+  color: #cbd5e1;
 }
 
 .code-text span.prop a {
@@ -645,20 +664,71 @@ ul.code-nav-buttons {
 .code-text span.prop a.next-value:hover,
 .code-text span.prop a.next-value:visited,
 .code-text span.prop a.next-value:active {
-  color: #9f74c4;
+  color: #c084fc;
   text-decoration: underline;
 }
 
 .code-text span.prop mark.number-mark {
-  color: #90a959;
+  color: #4ade80;
 }
 
 .code-text span.prop a.number-archive,
 .code-text span.prop a.number-archive:hover,
 .code-text span.prop a.number-archive:visited,
 .code-text span.prop a.number-archive:active {
-  color: #90a959;
+  color: #4ade80;
   text-decoration: underline;
+}
+
+/* Light Theme High-Contrast Overrides (WCAG AA > 4.5:1) */
+.theme-light .code-text span.operator {
+  color: #854d0e;
+}
+
+.theme-light .code-text span.prop {
+  color: #0369a1;
+}
+
+.theme-light .code-text span.prop mark {
+  color: #6b21a8;
+}
+
+.theme-light .code-text span.prop mark.operator-mark {
+  color: #854d0e;
+}
+
+.theme-light .code-text span.prop mark.boolean-mark {
+  color: #15803d;
+}
+
+.theme-light .code-text span.prop mark.date-mark {
+  color: #9d174d;
+}
+
+.theme-light .code-text span.prop mark.next-value::after,
+.theme-light .next-value::after {
+  color: #334155;
+}
+
+.theme-light .code-text span.prop a.next-value,
+.theme-light .code-text span.prop a.next-value:hover,
+.theme-light .code-text span.prop a.next-value:visited,
+.theme-light .code-text span.prop a.next-value:active {
+  color: #6b21a8;
+}
+
+.theme-light .code-text span.prop mark.number-mark,
+.theme-light .code-text span.prop a.number-archive,
+.theme-light .code-text span.prop a.number-archive:hover,
+.theme-light .code-text span.prop a.number-archive:visited,
+.theme-light .code-text span.prop a.number-archive:active {
+  color: #15803d;
+}
+
+.theme-light .code-nav-badge {
+  color: #854d0e;
+  background: rgba(133, 77, 14, 0.1);
+  border-color: rgba(133, 77, 14, 0.3);
 }
 
 /* Hero Manifesto Block */
