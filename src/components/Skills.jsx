@@ -11,7 +11,11 @@ const Skills = () => {
     <div className='skills-content'>
       <ul className='about-hard-skills'>
         {currentHardSkills.map((hard_skill) => (
-          <li className='hard-skill-item' key={hard_skill.skill}>
+          <li
+            className='hard-skill-item'
+            key={hard_skill.skill}
+            title={hard_skill.skill}
+          >
             <img
               className='hard-skill-img'
               src={hard_skill.image}

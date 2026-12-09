@@ -16,17 +16,28 @@ const Code = () => {
   const currentAbout = language === "en" ? about : about_es;
   const years = yearsSince(2018, 11);
 
-  // Draggable window state
+  // Draggable & resizable window state
+  const modalRef = useRef(null);
   const [position, setPosition] = useState({ x: 0, y: 0 });
+  const [size, setSize] = useState(null);
   const [isDragging, setIsDragging] = useState(false);
+  const [isResizing, setIsResizing] = useState(false);
   const dragStartRef = useRef({ startX: 0, startY: 0 });
+  const resizeStartRef = useRef({
+    startX: 0,
+    startY: 0,
+    startWidth: 0,
+    startHeight: 0,
+  });
 
-  // Reset position when resizing into mobile view
+  // Reset position & size when resizing into mobile view
   React.useEffect(() => {
     const handleResize = () => {
       if (typeof window !== "undefined" && window.innerWidth <= 809) {
         setPosition({ x: 0, y: 0 });
+        setSize(null);
         setIsDragging(false);
+        setIsResizing(false);
       }
     };
     window.addEventListener("resize", handleResize);
@@ -101,15 +112,82 @@ const Code = () => {
   const handleResetPosition = (e) => {
     if (e) e.stopPropagation();
     setPosition({ x: 0, y: 0 });
+    setSize(null);
+  };
+
+  const handleResizePointerDown = (e) => {
+    if (typeof window !== "undefined" && window.innerWidth <= 809) {
+      return;
+    }
+    e.stopPropagation();
+    e.preventDefault();
+    if (!modalRef.current) return;
+
+    const rect = modalRef.current.getBoundingClientRect();
+    resizeStartRef.current = {
+      startX: e.clientX,
+      startY: e.clientY,
+      startWidth: rect.width,
+      startHeight: rect.height,
+    };
+    setIsResizing(true);
+
+    const onPointerMove = (moveEvent) => {
+      const maxWidth =
+        typeof window !== "undefined"
+          ? Math.min(820, window.innerWidth - 40)
+          : 820;
+      const maxHeight =
+        typeof window !== "undefined"
+          ? Math.min(680, window.innerHeight - 80)
+          : 680;
+      const nextWidth = Math.max(
+        320,
+        Math.min(
+          maxWidth,
+          resizeStartRef.current.startWidth +
+            (moveEvent.clientX - resizeStartRef.current.startX)
+        )
+      );
+      const nextHeight = Math.max(
+        240,
+        Math.min(
+          maxHeight,
+          resizeStartRef.current.startHeight +
+            (moveEvent.clientY - resizeStartRef.current.startY)
+        )
+      );
+      setSize({ width: nextWidth, height: nextHeight });
+    };
+
+    const onPointerUp = () => {
+      setIsResizing(false);
+      window.removeEventListener("pointermove", onPointerMove);
+      window.removeEventListener("pointerup", onPointerUp);
+      window.removeEventListener("pointercancel", onPointerUp);
+    };
+
+    window.addEventListener("pointermove", onPointerMove);
+    window.addEventListener("pointerup", onPointerUp);
+    window.addEventListener("pointercancel", onPointerUp);
   };
 
   return (
     <div className='hero-data' id='update'>
       <div
-        className={`hero-update-modal hero-update-modal--draggable ${isDragging ? "is-dragging" : ""
-          }`}
+        ref={modalRef}
+        className={`hero-update-modal hero-update-modal--draggable ${
+          isDragging ? "is-dragging" : ""
+        } ${isResizing ? "is-resizing" : ""}`}
         style={{
           transform: `translate3d(${position.x}px, ${position.y}px, 0)`,
+          ...(size
+            ? {
+                width: `${size.width}px`,
+                maxWidth: `${size.width}px`,
+                height: `${size.height}px`,
+              }
+            : {}),
         }}
         onPointerDown={handlePointerDown}
         onPointerMove={handlePointerMove}
@@ -138,7 +216,7 @@ const Code = () => {
             {currentAbout.map((info) => (
               <img
                 key={info.name}
-                src={info.imagePic}
+                src='./img/juanfalibene_avatar_memoji.webp'
                 alt={info.name}
                 className='hero-profile-img-pic'
                 width='500'
@@ -165,19 +243,25 @@ const Code = () => {
             <span className='prop'>
               role:{" "}
               <mark className='next-value'>
-                "Web Developer • WordPress &amp; Front-End"
+                "Front-End &amp; Web Dev • UI/UX, Marketing &amp; WP"
               </mark>
             </span>
-            {/* Services array */}
+            {/* Focus areas array */}
             <span className='prop'>
-              services:{" "}
+              focus:{" "}
               <mark className='next-value'>
-                {`["Custom Web & WordPress Dev", "Tech Partner for Agencies", "Technical Consulting & Audit", "Proactive Maintenance", "Performance & WPO"]`}
+                {`["Front-End & Landings (Astro/React)", "Marketing & Brand Web", "WordPress & WooCommerce", "AI-Augmented Workflows", "WPO & Technical SEO"]`}
               </mark>
             </span>
             <span className='prop'>
-              availableForWork:{" "}
+              openToFullTime:{" "}
               <mark className='boolean-mark next-value'>true</mark>
+            </span>
+            <span className='prop'>
+              targetTeams:{" "}
+              <mark className='next-value'>
+                "Marketing, Brand &amp; Digital Product"
+              </mark>
             </span>
             <span className='prop'>
               worksDelivered:{" "}
@@ -187,7 +271,7 @@ const Code = () => {
                 rel='noreferrer noopener'
                 className='next-value number-archive'
               >
-                <mark className='number-mark'>75</mark>
+                <mark className='number-mark'>76</mark>
               </a>
             </span>
             <span className='prop'>
@@ -195,22 +279,26 @@ const Code = () => {
               <mark className='number-mark next-value'>{years}</mark>
             </span>
             <span className='prop'>
-              location: <mark className='next-value'>"Barcelona, ES"</mark>
+              location:{" "}
+              <mark className='next-value'>
+                "Barcelona, ES (Hybrid / Remote EU)"
+              </mark>
             </span>
             <span className='prop'>
               lastUpdate:{" "}
-              <mark className='date-mark next-value'>"03-09-2026"</mark>
+              <mark className='date-mark next-value'>"08-12-2026"</mark>
             </span>
             <span className='operator'>{`}`}</span>
           </pre>
         </div>
 
-        {/* Visual corner resize handle */}
-        <div className='code-resize-handle' aria-hidden='true'>
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
+        {/* Corner resize handle */}
+        <div
+          className='code-resize-handle'
+          aria-hidden='true'
+          title='Drag to resize'
+          onPointerDown={handleResizePointerDown}
+        ></div>
       </div>
     </div>
   );

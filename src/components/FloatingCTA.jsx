@@ -44,30 +44,32 @@ const FloatingCTA = () => {
         ×
       </button>
       <div className='floating-cta-body'>
-        <p className='floating-cta-eyebrow'>WordPress &amp; Front-End</p>
+        <p className='floating-cta-eyebrow'>Front-End &amp; Web Developer</p>
         <p className='floating-cta-headline'>
           {language === "en"
-            ? "Need a Tech Partner?"
-            : "¿Buscas un Tech Partner?"}
+            ? "Looking for a Front-End Developer?"
+            : "¿Buscas un Desarrollador Front-End?"}
         </p>
         <p className='floating-cta-sub'>
           {language === "en"
-            ? "Technical criteria, reliability, and custom web development."
-            : "Criterio técnico, fiabilidad y desarrollo web a medida."}
+            ? "Open to full-time roles (Barcelona / Remote) and custom web builds."
+            : "Disponible para puesto fijo (Barcelona / Remoto) y desarrollos web a medida."}
         </p>
         <div className='floating-cta-actions'>
           <Link
-            to='/services'
+            to='/contact'
             className='floating-cta-btn'
             id='floating-cta-button'
           >
-            {t("servicesCtaBtn")}
+            {language === "en"
+              ? "Let's Talk / Interview →"
+              : "Hablemos / Entrevista →"}
           </Link>
           <Link
-            to='/contact'
+            to='/services'
             className='floating-cta-btn-secondary'
           >
-            {language === "en" ? "Book 30-min Call ↗" : "Agendar llamada 30 min ↗"}
+            {language === "en" ? "Capabilities & Stack ↗" : "Servicios & Stack ↗"}
           </Link>
         </div>
       </div>

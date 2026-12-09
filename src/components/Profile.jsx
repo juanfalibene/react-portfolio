@@ -1,6 +1,6 @@
 import React, { useState } from "react";
-import { about } from "../data";
-import { about_es } from "../data_es";
+import { about, recruiter_bento } from "../data";
+import { about_es, recruiter_bento_es } from "../data_es";
 import { About } from "./About";
 import Clients from "./Clients";
 import Skills from "./Skills";
@@ -20,6 +20,7 @@ export default function Profile() {
   };
 
   const aboutData = language === "en" ? about : about_es;
+  const bento = language === "en" ? recruiter_bento : recruiter_bento_es;
 
   return (
     <section id='profile' className='profile section-wrapper'>
@@ -71,6 +72,58 @@ export default function Profile() {
             </div>
           </div>
         ))}
+
+        {/* Recruiter Bento Grid */}
+        <div className='recruiter-bento-wrapper'>
+          <h3 className='profile-skills-title'>{bento.eyebrow}</h3>
+          <div className='recruiter-bento'>
+            <article className='bento-card bento-card--wide'>
+              <div className='bento-status-row'>
+                <span className='bento-status-pill'>
+                  <span className='profile-photo-dot' aria-hidden='true'></span>
+                  {bento.status}
+                </span>
+              </div>
+              <h4 className='bento-card-title'>{bento.targetTitle}</h4>
+              <p className='bento-card-text'>{bento.targetDescription}</p>
+              <div className='bento-tags'>
+                {bento.roles.map((role) => (
+                  <span key={role} className='bento-tag bento-tag--accent'>
+                    {role}
+                  </span>
+                ))}
+              </div>
+            </article>
+
+            <article className='bento-card bento-card--metrics'>
+              <div className='bento-metrics-grid'>
+                {bento.metrics.map((metric) => (
+                  <div key={metric.label} className='bento-metric-item'>
+                    <span className='bento-metric-value'>{metric.value}</span>
+                    <span className='bento-metric-label'>{metric.label}</span>
+                  </div>
+                ))}
+              </div>
+            </article>
+
+            <article className='bento-card bento-card--half'>
+              <h4 className='bento-card-title'>{bento.valueTitle}</h4>
+              <p className='bento-card-text'>{bento.valueDescription}</p>
+            </article>
+
+            <article className='bento-card bento-card--half'>
+              <h4 className='bento-card-title'>{bento.stackTitle}</h4>
+              <div className='bento-tags'>
+                {bento.stackTags.map((tag) => (
+                  <span key={tag} className='bento-tag'>
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              <p className='bento-meta-foot'>{bento.languages}</p>
+            </article>
+          </div>
+        </div>
 
         {/* Skills */}
         <div className='profile-skills'>

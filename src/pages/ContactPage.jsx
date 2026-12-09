@@ -8,8 +8,8 @@ export default function ContactPage() {
   const { language, t } = useLanguage();
   const [searchParams] = useSearchParams();
 
-  // Pre-select service if passed in query string (?service=audit)
-  const initialService = searchParams.get("service") || "development";
+  // Pre-select inquiry type if passed in query string (?service=audit)
+  const initialService = searchParams.get("service") || "hiring";
 
   const [formData, setFormData] = useState({
     name: "",
@@ -27,8 +27,8 @@ export default function ContactPage() {
   useEffect(() => {
     const title =
       language === "en"
-        ? "Contact & Discovery Call — Juan Falibene | Web Developer • WordPress & Front-End"
-        : "Contacto y Llamada Inicial — Juan Falibene | Desarrollador Web • WordPress & Front-End";
+        ? "Contact & Interview — Juan Falibene | Front-End & Web Developer"
+        : "Contacto y Entrevista — Juan Falibene | Desarrollador Front-End & Web";
     document.title = title;
 
     const metaDesc = document.querySelector('meta[name="description"]');
@@ -36,8 +36,8 @@ export default function ContactPage() {
       metaDesc.setAttribute(
         "content",
         language === "en"
-          ? "Get in touch with Juan Falibene for WordPress development, technical audits, performance optimization or schedule a direct 30-minute discovery call."
-          : "Ponte en contacto con Juan Falibene para desarrollo WordPress, auditorías técnicas, optimización WPO o agenda una llamada inicial de 30 minutos."
+          ? "Get in touch with Juan Falibene for full-time Front-End & Web Developer roles (Barcelona / Remote), custom web builds, or schedule a 30-minute call."
+          : "Contacta con Juan Falibene para vacantes de Desarrollador Front-End & Web (Barcelona / Remoto), desarrollos a medida o agenda una llamada de 30 minutos."
       );
     }
   }, [language]);
@@ -65,8 +65,8 @@ export default function ContactPage() {
     if (!trimmedName || trimmedName.length < 2) {
       setErrorMessage(
         language === "en"
-          ? "Please enter a valid name or agency name."
-          : "Por favor, introduce un nombre o agencia válido."
+          ? "Please enter a valid name or company."
+          : "Por favor, introduce un nombre o empresa válido."
       );
       return;
     }
@@ -116,13 +116,13 @@ export default function ContactPage() {
             <div className='contact-page-header'>
               <h1 className='contact-page-title'>
                 {language === "en"
-                  ? "Let's build something scalable, performant & reliable."
-                  : "Construyamos una plataforma escalable, rápida y fiable."}
+                  ? "Let's talk about your team or web project."
+                  : "Hablemos sobre tu equipo o proyecto web."}
               </h1>
               <p className='contact-page-subtitle'>
                 {language === "en"
-                  ? "Choose the best path for your workflow: send a detailed inquiry with your technical scope or book a direct 30-minute discovery call."
-                  : "Elige la vía más conveniente para tu flujo: envía una consulta detallada con tu requerimiento técnico o agenda directamente una llamada de 30 minutos."}
+                  ? "Open to full-time Front-End & Web Developer roles (Barcelona / Remote) as well as custom web builds and technical audits. Send a message or book a 30-minute call."
+                  : "Disponible para puesto fijo como Desarrollador Front-End & Web (Barcelona / Remoto), así como desarrollos a medida y auditorías. Escríbeme o agenda una llamada de 30 minutos."}
               </p>
             </div>
 
@@ -133,17 +133,17 @@ export default function ContactPage() {
               <div className='contact-form-card'>
                 <div className='contact-card-header'>
                   <span className='contact-card-tag'>
-                    {language === "en" ? "Direct Inquiry" : "Consulta Directa"}
+                    {language === "en" ? "Direct Message" : "Contacto Directo"}
                   </span>
                   <h2 className='contact-card-title'>
                     {language === "en"
-                      ? "Send Project Details"
-                      : "Cuéntame sobre tu proyecto"}
+                      ? "Send a Message"
+                      : "Envíame un mensaje"}
                   </h2>
                   <p className='contact-card-desc'>
                     {language === "en"
-                      ? "Fill in your specifications and I'll get back to you within 24 business hours."
-                      : "Describe tu requerimiento y te responderé en un plazo máximo de 24 horas laborables."}
+                      ? "Whether it's an interview, a role in your team, or a web project, I'll reply within 24 business hours."
+                      : "Tanto si es una entrevista para tu equipo como un proyecto web, te responderé en menos de 24 horas laborables."}
                   </p>
                 </div>
 
@@ -188,7 +188,7 @@ export default function ContactPage() {
                     {/* Name */}
                     <div className='form-group'>
                       <label htmlFor='contact-name' className='form-label'>
-                        {language === "en" ? "Your Name / Agency" : "Nombre / Agencia"} *
+                        {language === "en" ? "Your Name / Company" : "Nombre / Empresa"} *
                       </label>
                       <input
                         type='text'
@@ -199,8 +199,8 @@ export default function ContactPage() {
                         onChange={handleChange}
                         placeholder={
                           language === "en"
-                            ? "Your name or agency name"
-                            : "Tu nombre o el de tu agencia"
+                            ? "Your name or company name"
+                            : "Tu nombre o el de tu empresa"
                         }
                         className='form-input'
                       />
@@ -227,8 +227,8 @@ export default function ContactPage() {
                     <div className='form-group'>
                       <label htmlFor='contact-website' className='form-label'>
                         {language === "en"
-                          ? "Website / Staging URL (optional)"
-                          : "Sitio Web / URL de Pruebas (opcional)"}
+                          ? "Company / Project URL (optional)"
+                          : "Web de la empresa / proyecto (opcional)"}
                       </label>
                       <input
                         type='url'
@@ -236,7 +236,7 @@ export default function ContactPage() {
                         name='website'
                         value={formData.website}
                         onChange={handleChange}
-                        placeholder='https://yourwebsite.com'
+                        placeholder='https://yourcompany.com'
                         className='form-input'
                       />
                     </div>
@@ -245,8 +245,8 @@ export default function ContactPage() {
                     <div className='form-group'>
                       <label htmlFor='contact-service' className='form-label'>
                         {language === "en"
-                          ? "Service / Area of Interest"
-                          : "Servicio o Tipo de Consulta"} *
+                          ? "Reason / Area of Interest"
+                          : "Motivo o Área de Interés"} *
                       </label>
                       <select
                         id='contact-service'
@@ -255,10 +255,15 @@ export default function ContactPage() {
                         onChange={handleChange}
                         className='form-select'
                       >
+                        <option value='hiring'>
+                          {language === "en"
+                            ? "Full-Time Role / Recruitment Interview"
+                            : "Puesto Fijo / Entrevista de Selección"}
+                        </option>
                         <option value='development'>
                           {language === "en"
-                            ? "Custom Web & WordPress Development"
-                            : "Desarrollo Web & WordPress a Medida"}
+                            ? "Front-End, Astro & WordPress Development"
+                            : "Desarrollo Front-End, Astro & WordPress"}
                         </option>
                         <option value='audit'>
                           {language === "en"
@@ -297,8 +302,8 @@ export default function ContactPage() {
                     <div className='form-group'>
                       <label htmlFor='contact-message' className='form-label'>
                         {language === "en"
-                          ? "Brief Description of the Project or Issue"
-                          : "Breve descripción del proyecto o problema"} *
+                          ? "Role, Team or Project Details"
+                          : "Detalles de la vacante, equipo o proyecto"} *
                       </label>
                       <textarea
                         id='contact-message'
@@ -309,8 +314,8 @@ export default function ContactPage() {
                         onChange={handleChange}
                         placeholder={
                           language === "en"
-                            ? "Tell me about your current stack, timeline, and what you're looking to achieve..."
-                            : "Cuéntame sobre el stack actual, plazos y los objetivos técnicos a resolver..."
+                            ? "Tell me about the role, team, stack, or what you're looking to build..."
+                            : "Cuéntame sobre la vacante, equipo, stack o el proyecto que tienes en mente..."
                         }
                         className='form-textarea'
                       />
@@ -339,13 +344,13 @@ export default function ContactPage() {
                   </span>
                   <h2 className='calendly-card-title'>
                     {language === "en"
-                      ? "Book a 30-Min Discovery Call"
-                      : "Agendar Llamada Inicial de 30 Minutos"}
+                      ? "Book a 30-Min Call / Interview"
+                      : "Agendar Llamada o Entrevista (30 min)"}
                   </h2>
                   <p className='calendly-card-desc'>
                     {language === "en"
-                      ? "Ideal for agency directors, product leads, and technical founders who want to evaluate scope, timeline, and technical alignment directly."
-                      : "Ideal para directores de agencia, responsables de producto y fundadores técnicos que prefieren analizar alcance, viabilidad técnica y plazos de forma directa."}
+                      ? "Ideal for recruiters, hiring managers, and product or agency leads who want to discuss a role, team fit, or project scope directly."
+                      : "Ideal para recruiters, hiring managers y responsables de producto o agencia que prefieren evaluar encaje de perfil, vacante o alcance técnico de forma directa."}
                   </p>
                 </div>
 
@@ -362,11 +367,11 @@ export default function ContactPage() {
                     <li className='calendly-spec-item'>
                       <span className='spec-bullet'>•</span>
                       <div>
-                        <strong>{language === "en" ? "In-Depth Diagnosis" : "Diagnóstico a Fondo"}</strong>
+                        <strong>{language === "en" ? "Role Fit or Technical Scope" : "Encaje de Perfil o Alcance"}</strong>
                         <p>
                           {language === "en"
-                            ? "We use the call to understand every aspect of your project and prepare an accurate, thorough diagnosis."
-                            : "Aprovechamos la llamada para conocer todos los detalles del proyecto, entenderlo y diagnosticar a fondo."}
+                            ? "We use the call to review team needs, role expectations, or project goals directly."
+                            : "Aprovechamos la llamada para revisar necesidades del equipo, expectativas del puesto o los detalles de tu proyecto."}
                         </p>
                       </div>
                     </li>

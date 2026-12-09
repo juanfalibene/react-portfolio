@@ -1,13 +1,23 @@
 // Works
 export const works_es = [
   {
+    title: "LP Yapas",
+    subtitle: "Landing Page • Próximo Lanzamiento",
+    category: "Astro & Scroll-Driven UI",
+    tags: ["Astro", "Scroll-Driven", "UI/UX", "WPO", "AI-Augmented"],
+    cover: "./img/projects/lp_yapas.webp",
+    link: "https://yapasblend.com/",
+    class: "full wide yapas-cover",
+    blog_link: "",
+  },
+  {
     title: "Sublima Lashes",
     subtitle: "E-commerce",
     category: "Desarrollo Wordpress",
     tags: ["Wireframes", "Templates", "CSS3", "UI/UX", "WPO", "Landing Page"],
     cover: "./img/projects/sublima--3.webp",
     link: "https://www.sublimalashes.com/",
-    class: "full wide",
+    class: "vertical quarter",
   },
   {
     title: "Delaviuda",
@@ -16,7 +26,7 @@ export const works_es = [
     tags: ["Templates", "CSS3", "ACF", "WooCommerce", "SEO", "WPO"],
     cover: "./img/projects/delaviuda.webp",
     link: "https://www.delaviuda.com/",
-    class: "square half",
+    class: "vertical quarter",
   },
   {
     title: "El Almendro",
@@ -25,7 +35,7 @@ export const works_es = [
     tags: ["Templates", "CSS3", "ACF", "WooCommerce", "SEO", "WPO"],
     cover: "./img/projects/elalmendro.webp",
     link: "https://www.elalmendro.com/",
-    class: "square half",
+    class: "vertical quarter",
   },
   {
     title: "PSworks",
@@ -34,7 +44,7 @@ export const works_es = [
     tags: ["JS", "CSS3", "ACF", "CPT UI", "SEO", "WPO"],
     cover: "./img/projects/psworks_02.webp",
     link: "https://www.psworks.es/",
-    class: "full wide",
+    class: "square half",
   },
   {
     title: "Socialisssima",
@@ -43,7 +53,7 @@ export const works_es = [
     tags: ["JS", "CSS3", "ACF", "CPT UI", "SEO", "WPO"],
     cover: "./img/projects/socialisssima_2024.webp",
     link: "https://socialisssima.com/",
-    class: "full wide",
+    class: "square half",
   },
   {
     title: "Pollinators & Prairies",
@@ -117,18 +127,7 @@ export const projects_es = [
     github_link: "https://github.com/juanfalibene/discava-digital",
     blog_link:
       "https://juanfalibene.com/writing/#/post/id=1943&category=idea-de-proyecto",
-    class: "full wide",
-  },
-  {
-    title: "CaliTrack",
-    subtitle: "App de IA",
-    category: "AI vibe coding",
-    tags: ["React.js", "CSS3", "JS Vanilla", "HTML5"],
-    cover: "./img/projects/calitrack_mobile.webp",
-    link: "https://jf-calitrack.lovable.app/",
-    blog_link:
-      "https://juanfalibene.com/writing/#/post/id=1909&category=idea-de-proyecto",
-    class: "half square",
+    class: "full wide-plus",
   },
   {
     title: "Juan Falibene Writing",
@@ -146,26 +145,9 @@ export const projects_es = [
     ],
     cover: "./img/projects/project_blog_writing.webp",
     link: "https://juanfalibene.com/writing",
-    class: "half square",
+    class: "half square-wide",
     blog_link:
       "https://juanfalibene.com/writing/#/post/id=28&category=idea-de-proyecto",
-  },
-  {
-    title: "Daily News",
-    subtitle: "React Web APP",
-    category: "Desarrollo Front-End",
-    tags: [
-      "React",
-      "Redux",
-      "Google API",
-      "G News API",
-      "Axios",
-      "Material UI",
-    ],
-    cover: "./img/projects/daily-news-app-g.webp",
-    link: "https://dev.juanfalibene.com/daily-news",
-    github_link: "https://github.com/juanfalibene/daily-news",
-    class: "half wide",
   },
   {
     title: "Dev Tree",
@@ -186,11 +168,39 @@ export const projects_es = [
       "Python",
     ],
     cover: "./img/projects/project-wp-theme-dev.webp",
-    link: "https://links.juanfalibene.com/dev-tree/",
-    class: "half square",
-    github_link: "https://github.com/juanfalibene/web-dev-tree",
+    link: "https://links.juanfalibene.com/",
+    class: "half square-wide",
+    github_link: "https://github.com/juanfalibene/",
     blog_link:
       "https://juanfalibene.com/writing/#/post/id=235&category=idea-de-proyecto",
+  },
+  {
+    title: "CaliTrack",
+    subtitle: "App de IA",
+    category: "AI vibe coding",
+    tags: ["React.js", "CSS3", "JS Vanilla", "HTML5"],
+    cover: "./img/projects/calitrack_mobile.webp",
+    link: "https://jf-calitrack.lovable.app/",
+    blog_link:
+      "https://juanfalibene.com/writing/#/post/id=1909&category=idea-de-proyecto",
+    class: "half square-wide",
+  },
+  {
+    title: "Daily News",
+    subtitle: "React Web APP",
+    category: "Desarrollo Front-End",
+    tags: [
+      "React",
+      "Redux",
+      "Google API",
+      "G News API",
+      "Axios",
+      "Material UI",
+    ],
+    cover: "./img/projects/daily-news-app-g.webp",
+    link: "https://dev.juanfalibene.com/daily-news",
+    github_link: "https://github.com/juanfalibene/daily-news",
+    class: "half square-wide",
   },
   {
     title: "Music Portfolio",
@@ -200,7 +210,7 @@ export const projects_es = [
     cover: "./img/projects/project02.webp",
     link: "https://music.juanfalibene.com/",
     github_link: "https://github.com/juanfalibene/react-music-portfolio",
-    class: "half square",
+    class: "half square-wide",
   },
   {
     title: "Proyectos Simples",
@@ -210,7 +220,7 @@ export const projects_es = [
     cover: "./img/projects/song_of_the_day_app.webp",
     link: "https://juanfalibene.com/writing/#/challenges",
     github_link: "https://github.com/juanfalibene/",
-    class: "half square",
+    class: "half square-wide",
   },
 ];
 
@@ -244,7 +254,7 @@ export const hard_skills_es = [
     image: "./img/skills/html-5.svg",
   },
   {
-    skill: "CCS3",
+    skill: "CSS3",
     image: "./img/skills/css-3.svg",
   },
   {
@@ -256,12 +266,20 @@ export const hard_skills_es = [
     image: "./img/skills/react.svg",
   },
   {
+    skill: "Astro",
+    image: "./img/skills/astro.svg",
+  },
+  {
     skill: "Wordpress",
     image: "./img/skills/wordpress.svg",
   },
   {
     skill: "PHP",
     image: "./img/skills/php_02.svg",
+  },
+  {
+    skill: "Gemini AI",
+    image: "./img/skills/gemini.svg",
   },
   {
     skill: "Python",
@@ -299,16 +317,16 @@ export const about_es = [
   {
     name: "Juan Falibene",
     text: "Barcelona",
-    profession: "Desarrollador Web • WordPress & Front-End",
+    profession: "Desarrollador Web & Front-End • UI/UX, Marketing y WordPress",
     image: "./img/juanfalibene_profile_hover.jpg",
     imagePic: "./img/juanfalibene_profilepic_06_2025.webp",
     resume_page: "./resume/index.html",
     bio_lead:
-      "Desarrollo web integral. Criterio técnico, arquitectura limpia y resultados en los que puedes confiar.",
+      "Desarrollo web y Front-End en el punto de encuentro entre diseño, marketing e ingeniería limpia.",
     bio_story:
       "Llegué al desarrollo de forma híbrida, combinando aprendizaje autodidacta con el trabajo codo a codo con clientes particulares y agencias. Si te interesa saber más, cuento mi recorrido en mi <a href='https://juanfalibene.com/writing/#/post/id=522&category=historia' target='_blank' rel='noopener noreferrer'>historia en el blog</a>.",
     bio_excerpt:
-      "Después de más de 6 años colaborando con estudios de diseño, agencias y clientes directos, me adapto a lo que cada proyecto necesita: desarrollo a medida, soporte técnico de marca blanca o consultoría. Me importa que el diseño quede bien y que el código esté limpio, para que cada plataforma sea rápida, segura y fácil de hacer crecer.",
+      "Con más de 6 años desarrollando para marcas, estudios de diseño y agencias, uno sensibilidad visual, UX/UI y ejecución front-end: desde landings de alto impacto en Astro y React hasta plataformas a medida en WordPress y WooCommerce. Integro flujos asistidos por IA para entregar rápido sin sacrificar calidad de código, SEO ni rendimiento.",
     bio_values:
       "Criterio técnico, no parches. Cada proyecto tiene sus propias limitaciones y su propio stack. No impongo una tecnología concreta; me centro en entender lo que ya hay, construir soluciones sólidas, mejorar el rendimiento y asegurar que la plataforma pueda crecer de forma estable.",
     bio: "Mi <a href='https://juanfalibene.com/writing/#/post/id=522&category=historia' target='_blank' rel='noopener noreferrer'>trayectoria</a> combina educación formal y experiencia autodidacta, creciendo junto a agencias y clientes individuales. Disfruto colaborando en cada fase de un proyecto, buscando siempre el equilibrio entre creatividad, rendimiento y lo que el cliente realmente necesita.",
@@ -320,7 +338,7 @@ export const section_description_es = [
   {
     section: "Trabajos",
     description:
-      "En los últimos 6 años me he dedicado a diseñar y desarrollar sitios WordPress para agencias y clientes particulares. Me encargo de todo el proceso: diseño, desarrollo, soporte y transferencia de conocimientos para que cada equipo pueda seguir avanzando por su cuenta.",
+      "Webs corporativas, e-commerce y landings a medida desarrolladas en los últimos 6+ años para marcas y agencias: desde WordPress y WooCommerce hasta arquitecturas front-end modernas con Astro, React y CSS3, cuidando la marca, la UX y el rendimiento.",
   },
   {
     section: "Blog",
@@ -336,59 +354,87 @@ export const section_description_es = [
 
 // Hero Content (ES)
 export const hero_content_es = {
-  headline: "Desarrollador Web especializado en WordPress y Front-End. Desarrollo a medida, consultoría y partner tecnológico para agencias y marcas.",
-  subtitle: "Ayudo a agencias de diseño, equipos de producto y empresas a crear plataformas web, resolver retos técnicos complejos y hacer crecer sus proyectos con bases sólidas de ingeniería (HTML, CSS, JS/React, PHP).",
+  headline: "Desarrollador Web & Front-End para equipos de Marketing, Marca y Producto Digital.",
+  subtitle: "Conecto diseño, UX/UI y código limpio (HTML, CSS, JS/React, Astro, WordPress) para lanzar webs, campañas y aplicaciones de alto impacto, combinando criterio visual, base técnica y flujos asistidos por IA.",
   manifesto: "Criterio técnico, no parches. Cada proyecto tiene sus propias limitaciones y su propio stack. No impongo una tecnología concreta; me centro en entender lo que ya hay, sea un maquetador, un tema a medida o un entorno con bloques, para construir soluciones sólidas, mejorar el rendimiento y asegurar que la plataforma pueda crecer.",
 };
 
 // Services — Intro Headline & Subtitle (ES)
 export const services_intro_es = {
-  headline: "Servicios técnicos para agencias y marcas que necesitan desarrollo a medida, criterio técnico y plataformas web que funcionen de verdad.",
-  subtitle: "Desarrollo full-stack a medida, colaboración técnica con agencias, auditorías, consultoría y mantenimiento proactivo.",
+  headline: "Desarrollo Web & Front-End para marcas, equipos de marketing y agencias que buscan criterio visual y ejecución sólida.",
+  subtitle: "Desarrollo front-end y WordPress a medida, colaboración con agencias, auditorías técnicas, consultoría y mantenimiento proactivo.",
 };
 
 // Services List (ES)
 export const services_list_es = [
   {
     id: 1,
-    title: "Desarrollo Web & WordPress a Medida",
-    description: "Desarrollo frontend y WordPress a medida con arquitecturas modernas, maquetación limpia (HTML5/CSS3/JS/React), temas y plugins personalizados, integración de APIs y bloques nativos (FSE/Gutenberg). Código modular, mantenible y pensado para SEO técnico y tiempos de carga rápidos.",
+    title: "Front-End, Landings & Web a Medida (Astro, React & CSS)",
+    description: "Landing pages de alto impacto, aplicaciones web interactivas y sitios de marca con arquitecturas modernas (Astro, React, Scroll-Driven CSS, HTML5/JS). Precisión visual, accesibilidad y tiempos de carga mínimos.",
   },
   {
     id: 2,
-    title: "Auditoría Técnica de WordPress",
-    description: "Diagnóstico a fondo de rendimiento, salud de la base de datos, arquitectura de plugins/tema y vulnerabilidades de seguridad. Incluye un informe claro con plan de acción priorizado.",
+    title: "Desarrollo WordPress & WooCommerce a Medida",
+    description: "Desarrollo WordPress limpio y escalable: bloques nativos (FSE/Gutenberg), temas y plugins a medida, arquitecturas con ACF, tiendas WooCommerce e integraciones con APIs o CRMs.",
   },
   {
     id: 3,
-    title: "Consultoría Técnica y Arquitectura",
-    description: "Asesoramiento estratégico antes de un desarrollo o migración. Elegir el stack ideal (maquetador vs. bloques vs. a medida), planificar la arquitectura de datos y definir integraciones con APIs o CRMs.",
+    title: "Flujos Asistidos por IA & Automatización",
+    description: "Prototipado rápido, migraciones a sitios estáticos y automatización editorial mediante flujos asistidos por IA (Antigravity, Gemini y scripts a medida) para acelerar entregas sin perder criterio técnico ni visual.",
   },
   {
     id: 4,
-    title: "Mantenimiento Proactivo y Soporte",
-    description: "Gestión técnica continuada probando actualizaciones en entornos de prueba (Staging), con backups, monitorización y protocolos de recuperación para evitar caídas en producción.",
+    title: "Consultoría Técnica & Arquitectura Web",
+    description: "Elección estratégica del stack antes de construir o migrar: cuándo optar por Astro/estático, WordPress FSE, React o WooCommerce, planificando datos e integraciones limpias.",
   },
   {
     id: 5,
-    title: "WPO y Optimización de Rendimiento",
-    description: "Optimización real de la velocidad y Core Web Vitals (LCP, CLS, INP) atacando la causa raíz: limpieza de código, optimización de consultas a base de datos y configuración de caché.",
+    title: "WPO, Core Web Vitals & SEO Técnico",
+    description: "Optimización real de velocidad y Core Web Vitals (LCP, CLS, INP) atacando la causa raíz: limpieza de código, optimización de recursos, consultas a base de datos y caché.",
   },
   {
     id: 6,
-    title: "Resolución de Problemas y Diagnóstico",
-    description: "Intervención técnica para aislar y resolver errores críticos, conflictos de plugins, fallos tras actualizaciones o problemas de seguridad y malware.",
+    title: "Auditoría Técnica & Resolución de Problemas",
+    description: "Diagnóstico profundo de rendimiento, arquitectura de plugins/tema y seguridad, junto con intervención directa para resolver errores críticos, caídas o deuda técnica.",
   },
   {
     id: 7,
-    title: "Acompañamiento en Lanzamientos",
-    description: "Despliegue controlado para el paso a producción: checklist pre-lanzamiento, mapeo de redirecciones SEO (301), pruebas de carga y monitorización post-despliegue.",
+    title: "Lanzamientos, QA & Mantenimiento Proactivo",
+    description: "Despliegues controlados a producción con checklist pre-lanzamiento, mapeo de redirecciones SEO (301), pruebas en Staging, backups automatizados y monitorización.",
   },
 ];
+
+// Recruiter Bento Summary (ES)
+export const recruiter_bento_es = {
+  eyebrow: "Para Recruiters y Equipos de Contratación",
+  status: "Disponible para Puesto Fijo",
+  targetTitle: "Equipos de Marketing, Marca y Producto Digital",
+  targetDescription:
+    "Busco incorporarme a un equipo interno con contrato fijo (híbrido en Barcelona o remoto en España / UE) como Front-End & Web Developer, Marketing Web Developer o Creative Front-End.",
+  roles: ["Front-End & Web Dev", "Marketing / Growth Web", "Creative Front-End"],
+  metrics: [
+    { value: "6+", label: "Años desarrollando webs" },
+    { value: "75+", label: "Proyectos entregados" },
+  ],
+  valueTitle: "Diseño + Marketing + Código Limpio",
+  valueDescription:
+    "Uno criterio UX/UI, lenguaje de marketing y ejecución front-end sólida: paso de briefing o Figma a páginas rápidas y optimizadas para SEO sin fricciones.",
+  stackTitle: "Stack Principal & Flujo con IA",
+  stackTags: [
+    "HTML5 / CSS3",
+    "JavaScript / React",
+    "Astro",
+    "WordPress / WooCommerce",
+    "UI/UX & Scroll-Driven CSS",
+    "IA-Augmented (Antigravity / Gemini)",
+  ],
+  languages: "Español (Nativo) · English (Profesional) · Barcelona, ES",
+};
 
 // Client Fit (ES)
 export const client_fit_es = {
   bestFit: [
+    "Equipos de Marketing, Marca o Producto Digital que buscan un desarrollador web/front-end que hable su idioma, uniendo criterio visual, UX/UI y ejecución rápida y fiable.",
     "Agencias de diseño y comunicación que buscan un partner técnico senior en quien confiar el desarrollo, soporte o resolución de problemas de sus clientes.",
     "Empresas o marcas con webs activas (maquetadores, temas a medida o bloques) que se encuentran con problemas de rendimiento, caídas, errores tras actualizaciones o limitaciones técnicas.",
     "Equipos que necesitan integrar su web con APIs externas, CRMs o funcionalidades a medida en PHP/JS.",
@@ -403,41 +449,51 @@ export const client_fit_es = {
 // FAQs (ES)
 export const faqs_es = [
   {
-    question: "¿Cómo integras la Inteligencia Artificial y qué valor aporta el criterio técnico frente a la IA?",
-    answer: "La IA ya es parte de mi día a día. Esta misma web y muchos de mis proyectos usan herramientas y código asistido por IA. Pero generar código rápido no significa automáticamente tener una plataforma segura, optimizada y escalable. La IA acelera y abre posibilidades creativas, pero el criterio de ingeniería, el diagnóstico profundo, la arquitectura sólida y la responsabilidad sobre lo que se sube a producción siguen siendo lo que evita deuda técnica y garantiza resultados fiables.",
+    question: "¿Estás disponible para puesto fijo en equipos internos o solo trabajas como freelance?",
+    answer: "Estoy abierto activamente a incorporarme con contrato fijo a un equipo de Marketing, Marca o Producto Digital (híbrido en Barcelona o remoto en España / UE). Al mismo tiempo, sigo aceptando proyectos puntuales de desarrollo, auditoría o consultoría donde pueda aportar valor real.",
   },
   {
-    question: "¿Cómo evitas que la acumulación de parches y plugins genere deuda técnica o caídas tras actualizaciones?",
-    answer: "Acumular parches y plugins innecesarios es la causa principal de que una web vaya lenta o se rompa. Mi enfoque: buscar la raíz del problema, sustituir lo que sobra por código nativo y limpio, y probar cualquier actualización en Staging con copias de seguridad activas.",
+    question: "¿Cómo integras la Inteligencia Artificial y qué valor aporta tu criterio técnico?",
+    answer: "Uso la IA en mi flujo diario (Antigravity, Gemini y scripts a medida) para prototipar más rápido, lanzar landings modernas en Astro y automatizar tareas repetitivas. Generar código rápido no garantiza una web accesible, rápida y fiel a la marca: el criterio UX/UI, la arquitectura limpia, el WPO y el control final siguen marcando la diferencia.",
   },
   {
-    question: "¿Cómo te integras con agencias de diseño y equipos de trabajo?",
-    answer: "Trabajo como partner técnico o marca blanca. Me integro en tu flujo habitual (Slack, Figma, GitHub, Notion) respetando entregas, estándares de código y la visión de diseño.",
+    question: "¿Cómo trabajas con equipos de Marketing, Diseño y Producto?",
+    answer: "Me integro en el flujo habitual del equipo o agencia usando herramientas como Slack, Figma, GitHub y Notion. Mi punto fuerte es ser puente entre diseño y código: entiendo objetivos de campaña, jerarquía visual y SEO, transformando diseños de Figma o briefings en páginas rápidas y fiables.",
   },
   {
-    question: "¿Trabajas únicamente con desarrollo a medida o también con maquetadores como Elementor o WPBakery?",
-    answer: "Trabajo sobre el entorno que necesite el proyecto. Si tienes un sitio en producción montado con un maquetador, puedo auditarlo, optimizarlo y corregir fallos sin rehacerlo desde cero. Si el proyecto nace de cero, evaluamos juntos la mejor opción.",
+    question: "¿Qué stack recomiendas: Astro, React, WordPress a medida o maquetadores?",
+    answer: "Depende del objetivo. Para landings de campaña y sitios estáticos donde priman velocidad y cero mantenimiento, apuesto por Astro o React con CSS moderno. Para sitios con mucha gestión editorial o e-commerce, WordPress a medida (FSE, ACF, WooCommerce) funciona muy bien; y si ya usas Elementor o WPBakery, puedo auditarlo y optimizarlo sin rehacerlo desde cero.",
   },
   {
-    question: "¿Cómo iniciamos la colaboración?",
-    answer: "Puedes solicitar una reunión o escribir un mensaje a través del formulario. En una breve llamada analizamos las necesidades de tu sitio o proyecto y determinamos la mejor vía de trabajo.",
+    question: "¿Cómo evitas que los parches y plugins acumulados generen deuda técnica?",
+    answer: "Acumular parches y plugins innecesarios es la causa principal de que una web vaya lenta o se rompa. Busco la raíz del problema, sustituyo lo que sobra por código nativo y limpio, y pruebo cada actualización en Staging con copias de seguridad activas.",
   },
   {
-    question: "¿Qué diferencia tu mantenimiento técnico del que ofrecen otros proveedores?",
-    answer: "No me limito a hacer clic en 'actualizar' en la web pública. Pruebo las actualizaciones en un entorno clonado (Staging) antes de aplicarlas en producción, con backups activos y monitorización constante para que nada se rompa.",
+    question: "¿Cómo iniciamos una conversación, ya sea para una vacante o un proyecto?",
+    answer: "Puedes escribirme desde la página de Contacto o agendar una llamada breve de 30 minutos. Tanto si es una entrevista para un equipo interno como un proyecto o auditoría puntual, revisamos necesidades y encaje.",
   },
   {
     question: "¿Qué incluye una Auditoría Técnica?",
-    answer: "Recibirás un documento claro con el diagnóstico del estado de tu web: velocidad real, carga en base de datos, riesgo de plugins/tema y seguridad, junto con una lista de acciones ordenadas por prioridad e impacto.",
+    answer: "Un diagnóstico claro del estado real de tu web: velocidad (Core Web Vitals), carga en base de datos, riesgo de plugins/tema y seguridad, junto con una lista de acciones priorizadas por impacto.",
   },
   {
-    question: "¿El código y la web siguen siendo de mi propiedad?",
-    answer: "Totalmente. Todo el código, repositorio, accesos e información pertenecen al cliente o agencia. Se entrega con documentación para que el equipo tenga total independencia.",
+    question: "¿El código y la web siguen siendo propiedad del cliente o empresa?",
+    answer: "Totalmente. Todo el código, repositorio, accesos y documentación pertenecen a la empresa o cliente para que el equipo tenga total autonomía.",
   },
 ];
 
 // Blog Links
 export const blog_links_es = [
+  {
+    title:
+      "Cerrando Web Dev Tree: de WordPress con base de datos a sitio estático con bot semanal",
+    link: "https://juanfalibene.com/writing/#/post/id=2010&category=idea-de-proyecto",
+  },
+  {
+    title:
+      "Desarrollo de tiendas online en WordPress y WooCommerce: Sublimalashes, El Almendro y Delaviuda",
+    link: "https://juanfalibene.com/writing/#/post/id=2014&category=trabajo-cotidiano",
+  },
   {
     title: "Rediseño integral y desarrollo a medida para portfolio fotográfico",
     link: "https://juanfalibene.com/writing/#/post/id=2001&category=trabajo-cotidiano",
@@ -517,7 +573,7 @@ export const about_links_es = [
   },
   {
     name: "Dev & UX/UI Resources",
-    link: "https://links.juanfalibene.com/dev-tree",
+    link: "https://links.juanfalibene.com/",
     category: "development",
   },
   {

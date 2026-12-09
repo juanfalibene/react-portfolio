@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { works, section_description } from "../data";
 import { works_es, section_description_es } from "../data_es";
 import ViewArchive from "./ViewArchive";
@@ -6,16 +6,61 @@ import { useLanguage } from "../LanguageContext";
 
 export default function Works() {
   const { language } = useLanguage();
+  const [activeFilter, setActiveFilter] = useState("all");
   const currentWorks = language === "en" ? works : works_es;
   const currentSectionDescription =
     language === "en" ? section_description : section_description_es;
+
+  const getWorkGroup = (work) => {
+    if (!work.category.toLowerCase().includes("wordpress")) return "frontend";
+    const sub = work.subtitle.toLowerCase();
+    if (sub === "e-commerce") return "ecommerce";
+    if (sub === "portfolio") return "portfolios";
+    return "wordpress";
+  };
+
+  const countByGroup = (group) =>
+    currentWorks.filter((work) => getWorkGroup(work) === group).length;
+
+  const filters = [
+    {
+      id: "all",
+      label: language === "en" ? "All" : "Todos",
+      count: currentWorks.length,
+    },
+    {
+      id: "frontend",
+      label: language === "en" ? "Astro & Front-End" : "Astro y Front-End",
+      count: countByGroup("frontend"),
+    },
+    {
+      id: "ecommerce",
+      label: "E-commerce",
+      count: countByGroup("ecommerce"),
+    },
+    {
+      id: "portfolios",
+      label: "Portfolios",
+      count: countByGroup("portfolios"),
+    },
+    {
+      id: "wordpress",
+      label: "WordPress",
+      count: countByGroup("wordpress"),
+    },
+  ];
+
+  const filteredWorks =
+    activeFilter === "all"
+      ? currentWorks
+      : currentWorks.filter((work) => getWorkGroup(work) === activeFilter);
 
   return (
     <>
       <section id='works' className='section-wrapper'>
         <div className='content-box'>
           <h2 className='section-title'>
-            {language === "en" ? "Wordpress Works" : "Trabajos Wordpress"}
+            {language === "en" ? "Selected Works" : "Trabajos Destacados"}
           </h2>
           {currentSectionDescription.map((des, index) =>
             des.section === "Works" || des.section === "Trabajos" ? (
@@ -26,9 +71,33 @@ export default function Works() {
               />
             ) : null
           )}
+          <div
+            className='works-filters'
+            role='group'
+            aria-label={
+              language === "en"
+                ? "Filter works by stack"
+                : "Filtrar trabajos por tecnología"
+            }
+          >
+            {filters.map((filter) => (
+              <button
+                key={filter.id}
+                type='button'
+                className={`works-filter-btn ${
+                  activeFilter === filter.id ? "is-active" : ""
+                }`}
+                aria-pressed={activeFilter === filter.id}
+                onClick={() => setActiveFilter(filter.id)}
+              >
+                <span>{filter.label}</span>
+                <span className='works-filter-count'>{filter.count}</span>
+              </button>
+            ))}
+          </div>
         </div>
         <div className='projects-list'>
-          {currentWorks.map((work) => (
+          {filteredWorks.map((work) => (
             <a
               href={work.link}
               key={`${work.title}-${work.subtitle}`}

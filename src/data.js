@@ -1,13 +1,23 @@
 // Works
 export const works = [
   {
+    title: "LP Yapas",
+    subtitle: "Landing Page • Launch Coming Soon",
+    category: "Astro & Scroll-Driven UI",
+    tags: ["Astro", "Scroll-Driven", "UI/UX", "WPO", "AI-Augmented"],
+    cover: "./img/projects/lp_yapas.webp",
+    link: "https://yapasblend.com/",
+    class: "full wide yapas-cover",
+    blog_link: "",
+  },
+  {
     title: "Sublima Lashes",
     subtitle: "E-commerce",
     category: "Wordpress Development",
     tags: ["Wireframes", "Templates", "CSS3", "UI/UX", "WPO", "Landing Page"],
     cover: "./img/projects/sublima--3.webp",
     link: "https://www.sublimalashes.com/",
-    class: "full wide",
+    class: "vertical quarter",
   },
   {
     title: "Delaviuda",
@@ -16,7 +26,7 @@ export const works = [
     tags: ["Templates", "CSS3", "ACF", "WooCommerce", "SEO", "WPO"],
     cover: "./img/projects/delaviuda.webp",
     link: "https://www.delaviuda.com/",
-    class: "square half",
+    class: "vertical quarter",
   },
   {
     title: "El Almendro",
@@ -25,7 +35,7 @@ export const works = [
     tags: ["Templates", "CSS3", "ACF", "WooCommerce", "SEO", "WPO"],
     cover: "./img/projects/elalmendro.webp",
     link: "https://www.elalmendro.com/",
-    class: "square half",
+    class: "vertical quarter",
   },
   {
     title: "PSworks",
@@ -34,7 +44,7 @@ export const works = [
     tags: ["JS", "CSS3", "ACF", "CPT UI", "SEO", "WPO"],
     cover: "./img/projects/psworks_02.webp",
     link: "https://www.psworks.es/",
-    class: "full wide",
+    class: "square half",
   },
   {
     title: "Socialisssima",
@@ -43,7 +53,7 @@ export const works = [
     tags: ["JS", "CSS3", "ACF", "CPT UI", "SEO", "WPO"],
     cover: "./img/projects/socialisssima_2024.webp",
     link: "https://socialisssima.com/",
-    class: "full wide",
+    class: "square half",
   },
   {
     title: "Pollinators & Prairies",
@@ -116,18 +126,7 @@ export const projects = [
     github_link: "https://github.com/juanfalibene/discava-digital",
     blog_link:
       "https://juanfalibene.com/writing/#/post/id=1943&category=idea-de-proyecto",
-    class: "full wide",
-  },
-  {
-    title: "CaliTrack",
-    subtitle: "AI App",
-    category: "AI vibe coding",
-    tags: ["React.js", "CSS3", "JS Vanilla", "HTML5"],
-    cover: "./img/projects/calitrack_mobile.webp",
-    link: "https://jf-calitrack.lovable.app/",
-    blog_link:
-      "https://juanfalibene.com/writing/#/post/id=1909&category=idea-de-proyecto",
-    class: "half square",
+    class: "full wide-plus",
   },
   {
     title: "Juan Falibene Writing",
@@ -145,26 +144,9 @@ export const projects = [
     ],
     cover: "./img/projects/project_blog_writing.webp",
     link: "https://juanfalibene.com/writing",
-    class: "half square",
+    class: "half square-wide",
     blog_link:
       "https://juanfalibene.com/writing/#/post/id=28&category=idea-de-proyecto",
-  },
-  {
-    title: "Daily News",
-    subtitle: "React Web APP",
-    category: "Front End Development",
-    tags: [
-      "React",
-      "Redux",
-      "Google API",
-      "G News API",
-      "Axios",
-      "Material UI",
-    ],
-    cover: "./img/projects/daily-news-app-g.webp",
-    link: "https://dev.juanfalibene.com/daily-news",
-    github_link: "https://github.com/juanfalibene/daily-news",
-    class: "half wide",
   },
   {
     title: "Dev Tree",
@@ -185,11 +167,39 @@ export const projects = [
       "Python",
     ],
     cover: "./img/projects/project-wp-theme-dev.webp",
-    link: "https://links.juanfalibene.com/dev-tree/",
-    class: "half square",
+    link: "https://links.juanfalibene.com/",
+    class: "half square-wide",
     github_link: "https://github.com/juanfalibene/web-dev-tree",
     blog_link:
       "https://juanfalibene.com/writing/#/post/id=235&category=idea-de-proyecto",
+  },
+  {
+    title: "CaliTrack",
+    subtitle: "AI App",
+    category: "AI vibe coding",
+    tags: ["React.js", "CSS3", "JS Vanilla", "HTML5"],
+    cover: "./img/projects/calitrack_mobile.webp",
+    link: "https://jf-calitrack.lovable.app/",
+    blog_link:
+      "https://juanfalibene.com/writing/#/post/id=1909&category=idea-de-proyecto",
+    class: "half square-wide",
+  },
+  {
+    title: "Daily News",
+    subtitle: "React Web APP",
+    category: "Front End Development",
+    tags: [
+      "React",
+      "Redux",
+      "Google API",
+      "G News API",
+      "Axios",
+      "Material UI",
+    ],
+    cover: "./img/projects/daily-news-app-g.webp",
+    link: "https://dev.juanfalibene.com/daily-news",
+    github_link: "https://github.com/juanfalibene/daily-news",
+    class: "half square-wide",
   },
   {
     title: "Music Portfolio",
@@ -199,7 +209,7 @@ export const projects = [
     cover: "./img/projects/project02.webp",
     link: "https://music.juanfalibene.com/",
     github_link: "https://github.com/juanfalibene/react-music-portfolio",
-    class: "half square",
+    class: "half square-wide",
   },
   {
     title: "Simple Projects",
@@ -209,7 +219,7 @@ export const projects = [
     cover: "./img/projects/song_of_the_day_app.webp",
     link: "https://juanfalibene.com/writing/#/challenges",
     github_link: "https://github.com/juanfalibene/",
-    class: "half square",
+    class: "half square-wide",
   },
 ];
 // Clients
@@ -242,7 +252,7 @@ export const hard_skills = [
     image: "./img/skills/html-5.svg",
   },
   {
-    skill: "CCS3",
+    skill: "CSS3",
     image: "./img/skills/css-3.svg",
   },
   {
@@ -254,12 +264,20 @@ export const hard_skills = [
     image: "./img/skills/react.svg",
   },
   {
+    skill: "Astro",
+    image: "./img/skills/astro.svg",
+  },
+  {
     skill: "Wordpress",
     image: "./img/skills/wordpress.svg",
   },
   {
     skill: "PHP",
     image: "./img/skills/php_02.svg",
+  },
+  {
+    skill: "Gemini AI",
+    image: "./img/skills/gemini.svg",
   },
   {
     skill: "Python",
@@ -296,16 +314,16 @@ export const about = [
   {
     name: "Juan Falibene",
     text: "Barcelona, Spain",
-    profession: "Web Developer • WordPress & Front-End",
+    profession: "Front-End & Web Developer • UI/UX, Marketing & WordPress",
     image: "./img/juanfalibene_profile_hover.jpg",
     imagePic: "./img/juanfalibene_profilepic_06_2025.webp",
     resume_page: "./resume/index.html",
     bio_lead:
-      "Full-cycle web development. Technical criteria, clean architecture, and results you can trust.",
+      "Web & Front-End development at the intersection of design, marketing, and clean engineering.",
     bio_story:
       "I got into development through a mix of self-teaching and working alongside agencies and individual clients. If you're curious, I wrote about my background in my <a href='https://juanfalibene.com/writing/#/post/id=522&category=historia' target='_blank' rel='noopener noreferrer'>story on the blog</a>.",
     bio_excerpt:
-      "After 6+ years working with design studios, agencies, and direct clients, I adapt to what each project needs: custom development, white-label tech support, or consulting. I care about getting the design right and writing clean code, so every platform ends up fast, secure, and ready to grow.",
+      "With 6+ years building for brands, design studios, and agencies, I bridge visual craft, UX/UI, and front-end execution—from high-impact landings in Astro and React to custom WordPress & WooCommerce platforms. I integrate AI-assisted workflows to move fast without sacrificing code quality, SEO, or performance.",
     bio_values:
       "Technical criteria over quick fixes. Every project has its own stack and its own constraints. I don't push a single tool; I focus on understanding what's already there, building solid solutions, improving performance, and making sure the platform can actually scale.",
     bio: "My <a href='https://juanfalibene.com/writing/#/post/id=522&category=historia' target='_blank' rel='noopener noreferrer'>path</a> has been a combination of formal education and self-taught learning, growing alongside agencies and individual clients. I enjoy collaborating through every phase of a project, always looking for the right balance between creativity, performance, and what the client actually needs.",
@@ -316,7 +334,7 @@ export const section_description = [
   {
     section: "Works",
     description:
-      "For the past 6 years I've been designing and developing WordPress sites for agencies and individual clients. I handle the full picture: design, development, support, and handing over everything so teams can keep moving on their own.",
+      "Client-facing websites, e-commerce platforms, and custom landings built over the past 6+ years—from custom WordPress & WooCommerce builds to modern front-end architectures with Astro, React, and CSS3, focused on brand, UX, and performance.",
   },
   {
     section: "Blog",
@@ -332,59 +350,87 @@ export const section_description = [
 
 // Hero Content
 export const hero_content = {
-  headline: "Web Developer specializing in WordPress & Front-End. Custom development, technical consulting, and tech partner for agencies and brands.",
-  subtitle: "I help design agencies, product leads, and businesses build web platforms, solve complex technical problems, and scale digital products with solid engineering (HTML, CSS, JS/React, PHP).",
+  headline: "Front-End & Web Developer for Marketing, Brand & Digital Product teams.",
+  subtitle: "I bridge design, UX/UI, and clean code (HTML, CSS, JS/React, Astro, WordPress) to ship high-impact websites, campaigns, and web apps—combining visual craft, technical criteria, and AI-augmented workflows.",
   manifesto: "Technical criteria over quick fixes. Every project has its own stack and constraints. I don't push a single tool. I focus on understanding what's already in place, whether it's a page builder, a custom theme, or a block-based setup, to build reliable solutions, improve performance, and make sure the platform can grow.",
 };
 
 // Services — Intro Headline & Subtitle
 export const services_intro = {
-  headline: "Web engineering for agencies and brands that need custom development, technical criteria, and platforms that actually work.",
-  subtitle: "Custom full-stack development, agency tech partnering, technical audits, consulting, and proactive maintenance.",
+  headline: "Web & Front-End engineering for brands, marketing teams, and agencies that need visual craft and solid execution.",
+  subtitle: "Custom front-end & WordPress development, agency tech partnering, technical audits, consulting, and proactive maintenance.",
 };
 
 // Services List
 export const services_list = [
   {
     id: 1,
-    title: "Custom Web & WordPress Development",
-    description: "Custom frontend and WordPress development with modern architectures: clean markup (HTML5/CSS3/JS/React), custom themes and plugins, API integrations, and native block development (FSE/Gutenberg). Modular, maintainable code built for technical SEO and fast load times.",
+    title: "Front-End, Landings & Custom Web (Astro, React & CSS)",
+    description: "High-impact landing pages, interactive web apps, and brand sites built with modern front-end architectures (Astro, React, Scroll-Driven CSS, HTML5/JS). Visual precision, accessibility, and fast load times.",
   },
   {
     id: 2,
-    title: "Technical WordPress Audit",
-    description: "A thorough diagnosis of performance, database health, plugin/theme architecture, and security risks. You get a clear, prioritized action plan.",
+    title: "Custom WordPress & WooCommerce Development",
+    description: "Tailored WordPress builds with clean code: native blocks (FSE/Gutenberg), custom themes and plugins, ACF architectures, WooCommerce stores, and API/CRM integrations built to scale.",
   },
   {
     id: 3,
-    title: "Technical Consulting & Architecture",
-    description: "Strategic guidance before a major build or migration. Choosing the right stack (builders vs. native blocks vs. custom code), planning data architecture, and mapping out API/CRM integrations.",
+    title: "AI-Augmented Workflows & Automation",
+    description: "Rapid prototyping, static site migrations, and editorial/content automation using AI-assisted workflows (Antigravity, Gemini, custom scripts)—accelerating delivery without sacrificing code quality or brand taste.",
   },
   {
     id: 4,
-    title: "Proactive Maintenance & Support",
-    description: "Ongoing managed technical support testing updates in Staging environments, with automated backups, monitoring, and rollback protocols.",
+    title: "Technical Consulting & Web Architecture",
+    description: "Strategic stack selection before a build or migration: deciding when to use Astro/static, WordPress FSE, React, or WooCommerce, and mapping clean data flows and integrations.",
   },
   {
     id: 5,
-    title: "Performance & Speed Optimization (WPO)",
-    description: "Speed optimization that goes after the root cause: Core Web Vitals (LCP, CLS, INP), code cleanup, database query tuning, and proper caching.",
+    title: "WPO, Core Web Vitals & Technical SEO",
+    description: "Root-cause performance optimization targeting Core Web Vitals (LCP, CLS, INP): code cleanup, asset optimization, database query tuning, semantic HTML, and proper caching.",
   },
   {
     id: 6,
-    title: "Troubleshooting & Issue Resolution",
-    description: "Targeted intervention to isolate and fix critical breakages, plugin conflicts, post-update errors, or security and malware issues.",
+    title: "Technical Audits & Troubleshooting",
+    description: "In-depth diagnosis of site speed, plugin/theme architecture, and security risks—plus targeted intervention to resolve critical errors, update breakages, or technical debt.",
   },
   {
     id: 7,
-    title: "Launch Support & Deployment",
-    description: "Controlled production rollouts with pre-launch checklists, SEO 301 redirect mapping, stress testing, and post-launch monitoring.",
+    title: "Launch Support & Proactive Maintenance",
+    description: "Controlled production rollouts with pre-launch QA checklists, SEO 301 redirect mapping, Staging-tested updates, automated backups, and ongoing monitoring.",
   },
 ];
+
+// Recruiter Bento Summary
+export const recruiter_bento = {
+  eyebrow: "For Recruiters & Hiring Teams",
+  status: "Open to Full-Time Roles",
+  targetTitle: "Marketing, Brand & Digital Product Teams",
+  targetDescription:
+    "Looking to join an internal team in a permanent role (Hybrid in Barcelona or Remote across Spain / EU) as a Front-End & Web Developer, Marketing Web Developer, or Creative Front-End.",
+  roles: ["Front-End & Web Dev", "Marketing / Growth Web", "Creative Front-End"],
+  metrics: [
+    { value: "6+", label: "Years shipping web projects" },
+    { value: "75+", label: "Projects delivered" },
+  ],
+  valueTitle: "Design + Marketing + Clean Code",
+  valueDescription:
+    "I bridge UX/UI taste, marketing language, and solid front-end execution—turning briefings or Figma files into fast, SEO-ready pages without friction.",
+  stackTitle: "Core Stack & AI Workflow",
+  stackTags: [
+    "HTML5 / CSS3",
+    "JavaScript / React",
+    "Astro",
+    "WordPress / WooCommerce",
+    "UI/UX & Scroll-Driven CSS",
+    "AI-Augmented (Antigravity / Gemini)",
+  ],
+  languages: "Spanish (Native) · English (Professional) · Barcelona, ES",
+};
 
 // Client Fit
 export const client_fit = {
   bestFit: [
+    "Marketing, Brand, or Digital Product teams looking for a front-end & web developer who speaks their language—bridging visual craft, UX/UI, and fast, reliable execution.",
     "Design and marketing agencies looking for a senior technical partner who can take on development, support, or troubleshooting for their clients.",
     "Businesses with live sites (page builders, custom themes, or native blocks) running into performance problems, update breakages, or technical walls.",
     "Teams needing custom PHP/JS features or seamless API/CRM integrations.",
@@ -399,40 +445,50 @@ export const client_fit = {
 // FAQs
 export const faqs = [
   {
-    question: "How do you integrate AI into your workflow, and why is technical criteria still essential?",
-    answer: "AI is already part of how I work every day. This portfolio and many of my projects use AI-assisted tools and workflows. But generating code fast doesn't automatically mean you get a secure, performant, and scalable platform. AI speeds things up and opens creative possibilities, but solid engineering, deep diagnostics, good architecture, and accountability for what goes to production are still what keep technical debt away and results reliable over time.",
+    question: "Are you open to full-time internal roles, or do you only work freelance?",
+    answer: "I am actively open to joining an internal Marketing, Brand, or Digital Product team in a permanent role (Hybrid in Barcelona or Remote across Spain / EU). At the same time, I continue taking on select web development, audit, and consulting projects where I can add real value.",
   },
   {
-    question: "How do you prevent plugin accumulation and quick fixes from causing technical debt or update breakages?",
+    question: "How do you integrate AI into your workflow, and why is technical criteria still essential?",
+    answer: "AI is already part of my daily workflow (Antigravity, Gemini, custom scripts) to prototype faster, build modern landings in Astro, and automate repetitive tasks. Generating code fast doesn't automatically mean you get an accessible, performant, and on-brand platform—UX/UI taste, clean architecture, WPO, and accountability for production are still what make the difference.",
+  },
+  {
+    question: "How do you collaborate with Marketing, Design, and Product teams?",
+    answer: "I plug directly into internal team workflows or agency pipelines using tools like Slack, Figma, GitHub, and Notion. My strength is bridging design and engineering: I understand marketing goals, visual hierarchy, and SEO, turning Figma designs or campaign briefings into fast, reliable code.",
+  },
+  {
+    question: "Which stack do you recommend: Astro, React, custom WordPress, or page builders?",
+    answer: "It depends on the goal. For high-conversion landings and editorial/static sites where speed and low maintenance matter, I lean toward Astro or React with modern CSS. For content-heavy sites or e-commerce, custom WordPress (native FSE blocks, ACF, WooCommerce) is great—and if you already run Elementor or WPBakery, I can audit and optimize it without forcing a rebuild.",
+  },
+  {
+    question: "How do you prevent plugin accumulation and quick fixes from causing technical debt?",
     answer: "Piling up quick fixes and unvetted plugins is the main reason sites get slow and unstable. I look for the root cause, swap out bloated dependencies for clean native code, and test every update in an isolated Staging environment with automated rollbacks.",
   },
   {
-    question: "How do you collaborate with design agencies and team workflows?",
-    answer: "I work as a technical partner or white-label developer. I plug into your existing tools (Slack, Figma, GitHub, Notion) and respect your timelines, code standards, and design specs.",
-  },
-  {
-    question: "Do you only work with custom code, or do you also support page builders like Elementor or WPBakery?",
-    answer: "I work with whatever stack fits the project best. If you already have a site on a page builder, I can audit it, optimize it, and fix issues without forcing a rebuild from scratch. For new projects, we figure out the best approach together (native FSE/blocks, custom ACF build, or a builder if that's what makes sense).",
-  },
-  {
-    question: "How do we get started?",
-    answer: "You can request a quick call or send a message via the contact section. In a short conversation, we review your current setup and determine the best action plan.",
-  },
-  {
-    question: "How is your technical maintenance different from standard options?",
-    answer: "I don't just hit \"update\" on a live site. I test updates in a Staging environment first, with automated backups and active monitoring to make sure nothing breaks in production.",
+    question: "How can we start a conversation—either for a role or a project?",
+    answer: "You can reach out via the Contact page or book a quick 30-minute call. Whether it's an interview for an internal role or scoping a web project/audit, we can review your needs and see if there's a strong fit.",
   },
   {
     question: "What is included in a Technical Audit?",
-    answer: "You get a clear report on where your site stands: real-world speed analysis, database queries, plugin/theme risk assessment, and a prioritized list of what to fix first.",
+    answer: "You get a clear report on where your site stands: real-world speed analysis (Core Web Vitals), database queries, plugin/theme risk assessment, and a prioritized list of what to fix first.",
   },
   {
     question: "Will I fully own the code and project assets?",
-    answer: "Yes, 100%. All code, repos, configurations, and access credentials belong to you or your agency. Everything comes with documentation so your team has full autonomy.",
+    answer: "Yes, 100%. All code, repos, configurations, and access credentials belong to you or your team, documented so everyone has full autonomy.",
   },
 ];
 // Blog Links
 export const blog_links = [
+  {
+    title:
+      "Closing Web Dev Tree: From Database-Backed WordPress to a Static Site with a Weekly Bot",
+    link: "https://juanfalibene.com/writing/#/post/id=2010&category=idea-de-proyecto",
+  },
+  {
+    title:
+      "Online Store Development in WordPress and WooCommerce: Sublimalashes, El Almendro, and Delaviuda",
+    link: "https://juanfalibene.com/writing/#/post/id=2014&category=trabajo-cotidiano",
+  },
   {
     title: "Complete Redesign and Custom Development for a Photography Portfolio",
     link: "https://juanfalibene.com/writing/#/post/id=2001&category=idea-de-proyecto",
@@ -527,7 +583,7 @@ export const about_links = [
   },
   {
     name: "Dev & UX/UI Resources",
-    link: "https://links.juanfalibene.com/dev-tree",
+    link: "https://links.juanfalibene.com/",
     category: "development",
   },
   {
