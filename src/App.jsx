@@ -26,8 +26,8 @@ function HomeLayout() {
   useEffect(() => {
     const title =
       language === "en"
-        ? "Juan Falibene | Web Developer • WordPress & Front-End"
-        : "Juan Falibene | Desarrollador Web • WordPress & Front-End";
+        ? "Juan Falibene | Front-End & Web Developer • UI/UX, Marketing & WordPress"
+        : "Juan Falibene | Desarrollador Front-End & Web • UI/UX, Marketing y WordPress";
     document.title = title;
 
     const metaDesc = document.querySelector('meta[name="description"]');
@@ -35,8 +35,8 @@ function HomeLayout() {
       metaDesc.setAttribute(
         "content",
         language === "en"
-          ? "Juan Falibene — Web Developer specializing in WordPress & Front-End. Custom development, agency tech partner, technical audits, and WPO based in Barcelona."
-          : "Juan Falibene — Desarrollador Web especializado en WordPress y Front-End. Desarrollo a medida, partner tecnológico para agencias, auditorías y WPO en Barcelona."
+          ? "Juan Falibene — Front-End & Web Developer based in Barcelona. Bridging UI/UX, marketing goals, Astro, React, WordPress & WooCommerce, and AI-augmented workflows."
+          : "Juan Falibene — Desarrollador Front-End & Web en Barcelona. Interfaces en Astro y React, WordPress y WooCommerce a medida, WPO y flujos asistidos por IA."
       );
     }
   }, [language]);

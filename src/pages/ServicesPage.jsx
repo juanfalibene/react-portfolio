@@ -12,8 +12,8 @@ export default function ServicesPage() {
   useEffect(() => {
     const title =
       language === "en"
-        ? "Services — Juan Falibene | Web Developer • WordPress & Front-End"
-        : "Servicios — Juan Falibene | Desarrollador Web • WordPress & Front-End";
+        ? "Capabilities & Services — Juan Falibene | Front-End & Web Developer"
+        : "Servicios y Capacidades — Juan Falibene | Desarrollador Front-End & Web";
     document.title = title;
 
     const metaDesc = document.querySelector('meta[name="description"]');
@@ -21,8 +21,8 @@ export default function ServicesPage() {
       metaDesc.setAttribute(
         "content",
         language === "en"
-          ? "WordPress technical audits, performance optimization, proactive maintenance, troubleshooting, consulting and launch support by Juan Falibene — based in Barcelona."
-          : "Auditoría técnica WordPress, optimización de rendimiento, mantenimiento proactivo, resolución de problemas, consultoría y acompañamiento en lanzamientos por Juan Falibene — Barcelona."
+          ? "Front-End & landings (Astro, React), custom WordPress & WooCommerce, AI-augmented workflows, technical audits, and WPO by Juan Falibene — Barcelona."
+          : "Desarrollo Front-End y landings (Astro, React), WordPress y WooCommerce a medida, flujos asistidos por IA, auditorías técnicas y WPO por Juan Falibene — Barcelona."
       );
     }
   }, [language]);

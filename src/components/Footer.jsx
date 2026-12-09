@@ -156,6 +156,17 @@ export default function Footer() {
                   <img
                     src='/img/skills/react.svg'
                     alt='React'
+                    title='React'
+                    className='footer-react-icon'
+                    width='15'
+                    height='15'
+                    loading='lazy'
+                  />{" "}
+                  +{" "}
+                  <img
+                    src='/img/skills/gemini.svg'
+                    alt='Gemini AI'
+                    title='Gemini AI'
                     className='footer-react-icon'
                     width='15'
                     height='15'

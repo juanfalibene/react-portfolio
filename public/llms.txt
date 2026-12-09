@@ -1,30 +1,38 @@
-# Juan Falibene — WordPress & Front-End Tech Partner
+# Juan Falibene — Front-End & Web Developer • UI/UX, Marketing & WordPress
 
-> Professional summary, technical background, and project index for AI agents, LLMs, and search crawlers.
+> Professional summary, technical background, availability, and project index for AI agents, LLMs, recruiters, and search crawlers.
 
 ## Overview
-Juan Falibene is a WordPress & Front-End Tech Partner based in Barcelona with over 6 years of experience. He specializes in crafting tailored digital experiences, blending intuitive UI/UX design with technical precision, high performance (WPO), and scalable front-end architecture.
+Juan Falibene is a Front-End & Web Developer based in Barcelona with 6+ years of production experience (75+ delivered projects). He bridges visual craft, UX/UI sensitivity, marketing goals, and clean engineering—building high-impact landings (Astro, Scroll-Driven CSS), React web apps, and custom WordPress & WooCommerce platforms, supported by AI-augmented workflows (Antigravity, Gemini).
 
-## Core Expertise & Services
-- [WordPress Development](https://juanfalibene.com/services): Custom themes, ACF (Advanced Custom Fields), CPT (Custom Post Types), plugin integration, and Headless WordPress implementations.
-- [Front-End Development](https://juanfalibene.com/services): Modern interfaces using React.js, JavaScript (ES6+), HTML5, and advanced CSS3 (Vanilla and Design Tokens).
-- [Technical Audits & WPO](https://juanfalibene.com/services): Web Performance Optimization (Core Web Vitals) and Technical SEO to ensure fast, indexable websites.
-- [Backend & Automation](https://juanfalibene.com/services): PHP for WordPress optimization and Python for workflow automation and AI integration.
+## Availability & Target Roles
+- **Status**: Open to permanent full-time roles (Hybrid in Barcelona or Remote across Spain / EU), as well as select web projects.
+- **Target Teams**: Marketing, Brand, Growth, and Digital Product teams.
+- **Target Roles**: Front-End & Web Developer, Marketing Web Developer, Creative Front-End Developer.
 
-## Key Projects & Portfolio
-- [Sublima Lashes](https://juanfalibene.com/): Full E-commerce WordPress development with a focus on UI/UX and WPO.
-- [Delaviuda & El Almendro](https://juanfalibene.com/): Specialist WordPress development for recognized Spanish corporate brands.
-- [CaliTrack](https://juanfalibene.com/): An AI-powered health and fitness tracking application built with a modern React stack.
-- [Juan Falibene Writing](https://juanfalibene.com/writing): A Headless WordPress blog demonstrating React integration and WP REST API capabilities.
+## Core Expertise & Capabilities
+- [Front-End & Landings](https://juanfalibene.com/services): High-impact landing pages and interactive interfaces using Astro, React.js, JavaScript (ES6+), HTML5, and modern CSS3 (Scroll-Driven Animations, Design Tokens).
+- [WordPress & WooCommerce](https://juanfalibene.com/services): Custom themes, FSE/Gutenberg native blocks, ACF Pro, CPT UI, WooCommerce e-commerce stores, and Headless WordPress.
+- [AI-Augmented Workflows & Automation](https://juanfalibene.com/services): Rapid prototyping, static site migrations, and editorial automation using Antigravity, Gemini, Python, and GitHub Actions.
+- [WPO & Technical SEO](https://juanfalibene.com/services): Core Web Vitals optimization (LCP, CLS, INP), technical audits, semantic HTML, and schema markup.
+
+## Key Works & Projects
+- [LP Yapas](https://yapasblend.com/): Brand landing page built with Astro, Scroll-Driven UI, and AI-augmented workflows (Launch Coming Soon).
+- [Sublima Lashes](https://www.sublimalashes.com/): Custom e-commerce WordPress development focused on UI/UX and WPO.
+- [Delaviuda](https://www.delaviuda.com/) & [El Almendro](https://www.elalmendro.com/): Custom WordPress & WooCommerce development for recognized Spanish consumer brands.
+- [CaliTrack](https://jf-calitrack.lovable.app/): AI-powered fitness tracking web app built with React.
+- [Juan Falibene Writing](https://juanfalibene.com/writing): Headless WordPress blog powered by React and the WP REST API.
+- [Dev Tree](https://links.juanfalibene.com/): Migrated from database-backed WordPress to a static site with weekly GitHub Actions + Python automation.
 
 ## Technical Stack & Skills
-- **Languages**: JavaScript (ES6+), PHP, HTML5, CSS3, Python.
-- **Frameworks & Libraries**: React.js, Redux, Material UI.
-- **CMS**: WordPress (Expert Level).
-- **Tools & Workflow**: GitHub, GitHub Actions, AI Vibe Coding, Vercel / Netlify, Webpack.
+- **Languages**: HTML5, CSS3 (Scroll-Driven UI), JavaScript (ES6+), PHP, Python.
+- **Frameworks & Platforms**: React.js, Astro, WordPress (FSE, ACF, WooCommerce).
+- **AI & Workflow**: Antigravity, Gemini AI, Git / GitHub, GitHub Actions, REST APIs.
 
 ## Links & Contact
 - [Official Website](https://juanfalibene.com/)
+- [Online Resume](https://juanfalibene.com/resume/)
+- [Contact & Interview Booking](https://juanfalibene.com/contact)
 - [Professional Blog](https://juanfalibene.com/writing)
 - [LinkedIn Profile](https://www.linkedin.com/in/juanfalibene/)
 - [GitHub Profile](https://github.com/juanfalibene)
@@ -35,13 +43,11 @@ Juan Falibene is a WordPress & Front-End Tech Partner based in Barcelona with ov
 
 ## Resumen en Español (Spanish Summary)
 
-> Resumen de perfil profesional y portfolio para crawlers de IA, LLMs y agentes de búsqueda.
+> Resumen de perfil profesional y portfolio para crawlers de IA, LLMs, recruiters y agentes de búsqueda.
 
 ### Descripción General
-Juan Falibene es un Socio Tecnológico en WordPress y Front-End radicado en Barcelona con más de 6 años de experiencia. Se especializa en crear experiencias digitales a medida, fusionando diseño UI/UX intuitivo con precisión técnica, optimización WPO y desarrollo React.
+Juan Falibene es Desarrollador Front-End & Web con base en Barcelona y más de 6 años de experiencia (más de 75 proyectos entregados). Conecta diseño visual, UX/UI, objetivos de marketing e ingeniería limpia: landings de alto impacto en Astro y CSS moderno (*Scroll-Driven UI*), aplicaciones en React y plataformas a medida en WordPress y WooCommerce, integrando flujos asistidos por IA (Antigravity, Gemini).
 
-### Servicios Principales
-- **Desarrollo WordPress**: Temas a medida, integración de plugins, ACF, CPT y Headless WordPress.
-- **Desarrollo Front-End**: Interfaces modernas con React.js, JavaScript (ES6+), HTML5 y CSS3 avanzado.
-- **Rendimiento & SEO**: Optimización WPO (Core Web Vitals) y SEO Técnico.
-
+### Disponibilidad y Búsqueda Laboral
+- **Disponibilidad**: Abierto a puesto fijo en equipos de Marketing, Marca o Producto Digital (híbrido en Barcelona o remoto en España / UE), además de proyectos web selectos.
+- **Roles objetivo**: Front-End & Web Developer, Marketing Web Developer, Creative Front-End Developer.
