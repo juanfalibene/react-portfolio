@@ -6,7 +6,7 @@ export const works_es = [
     category: "Astro & Scroll-Driven UI",
     tags: ["Astro", "Scroll-Driven", "UI/UX", "WPO", "AI-Augmented"],
     cover: "./img/projects/lp_yapas.webp",
-    link: "https://yapasblend.com/",
+    link: "https://yapasblends.com/",
     class: "full wide yapas-cover",
     blog_link: "",
   },
@@ -111,6 +111,29 @@ export const works_es = [
 // Projects
 export const projects_es = [
   {
+    title: "DJ Links",
+    subtitle: "WP Full Site Editing Demo",
+    category: "WordPress FSE y Full-Stack",
+    description:
+      "Plataforma bio-link y portfolio de audio para DJs construida desde cero con WordPress Full Site Editing (FSE) y un plugin propio. Centraliza sets de SoundCloud, Mixcloud y YouTube en un reproductor global persistente sin cortes al navegar, perfiles personalizables con paletas dinámicas, gestor de fechas de eventos y buscador en tiempo real. El proyecto se auditó y pulió con orquestación multiagente en Antigravity (/swarm), pruebas E2E con Playwright y se publicó como demo interactiva gratuita en WordPress Playground.",
+    tags: [
+      "WordPress FSE",
+      "PHP",
+      "JavaScript",
+      "SPA Navigation",
+      "Playwright E2E",
+      "SEO & JSON-LD",
+      "WCAG 2.1 AA",
+      "WordPress Playground",
+    ],
+    cover: "./img/projects/dj-links.webp",
+    link: "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/juanfalibene/dj-links/main/blueprint.json",
+    github_link: "https://github.com/juanfalibene/dj-links",
+    blog_link:
+      "https://blog.juanfalibene.com/dj-links-como-construi-una-plataforma-bio-link-para-djs-con-wordpress-fse-ia-antigravity-y-wordpress-playground/",
+    class: "full wide",
+  },
+  {
     title: "Discava!",
     subtitle: "APP Búsqueda Vinilos",
     category: "Desarrollo Front-End",
@@ -143,7 +166,7 @@ export const projects_es = [
       "HTML5",
       "SEO",
     ],
-    cover: "./img/projects/project_blog_writing.webp",
+    cover: "./img/projects/writing_cover.webp",
     link: "https://juanfalibene.com/writing",
     class: "half square-wide",
     blog_link:
@@ -167,7 +190,7 @@ export const projects_es = [
       "GitHub Actions",
       "Python",
     ],
-    cover: "./img/projects/project-wp-theme-dev.webp",
+    cover: "./img/projects/dev_tree_cover.webp",
     link: "https://links.juanfalibene.com/",
     class: "half square-wide",
     github_link: "https://github.com/juanfalibene/",
@@ -179,7 +202,7 @@ export const projects_es = [
     subtitle: "App de IA",
     category: "AI vibe coding",
     tags: ["React.js", "CSS3", "JS Vanilla", "HTML5"],
-    cover: "./img/projects/calitrack_mobile.webp",
+    cover: "./img/projects/calitrack_cover.webp",
     link: "https://jf-calitrack.lovable.app/",
     blog_link:
       "https://juanfalibene.com/writing/#/post/id=1909&category=idea-de-proyecto",
@@ -217,7 +240,7 @@ export const projects_es = [
     subtitle: "Colección",
     category: "Desarrollo Front-End",
     tags: ["JS Vanilla", "React", "CSS3", "HTML5"],
-    cover: "./img/projects/song_of_the_day_app.webp",
+    cover: "./img/projects/simple_projects_cover.webp",
     link: "https://juanfalibene.com/writing/#/challenges",
     github_link: "https://github.com/juanfalibene/",
     class: "half square-wide",
@@ -416,9 +439,9 @@ export const recruiter_bento_es = {
     { value: "6+", label: "Años desarrollando webs" },
     { value: "75+", label: "Proyectos entregados" },
   ],
-  valueTitle: "Diseño + Marketing + Código Limpio",
+  valueTitle: "Diseño, Marketing e Ingeniería Limpia",
   valueDescription:
-    "Uno criterio UX/UI, lenguaje de marketing y ejecución front-end sólida: paso de briefing o Figma a páginas rápidas y optimizadas para SEO sin fricciones.",
+    "Conecto sensibilidad visual, criterio UX/UI y objetivos de negocio con desarrollo front-end sólido. Desde landings de campaña y tiendas online hasta aplicaciones web a medida, transformo ideas o sistemas de diseño en productos rápidos, accesibles y preparados para SEO.",
   stackTitle: "Stack Principal & Flujo con IA",
   stackTags: [
     "HTML5 / CSS3",
@@ -486,6 +509,11 @@ export const faqs_es = [
 export const blog_links_es = [
   {
     title:
+      "DJ Links, plataforma bio-link para DJs con WordPress FSE, IA Antigravity y WordPress Playground",
+    link: "https://blog.juanfalibene.com/dj-links-como-construi-una-plataforma-bio-link-para-djs-con-wordpress-fse-ia-antigravity-y-wordpress-playground/",
+  },
+  {
+    title:
       "Cerrando Web Dev Tree: de WordPress con base de datos a sitio estático con bot semanal",
     link: "https://juanfalibene.com/writing/#/post/id=2010&category=idea-de-proyecto",
   },
@@ -518,10 +546,6 @@ export const blog_links_es = [
   {
     title: "Test de Vibe Coding con Lovable App: Calitrack",
     link: "https://juanfalibene.com/writing/#/post/id=1909&category=idea-de-proyecto",
-  },
-  {
-    title: "CV Web 2025",
-    link: "https://juanfalibene.com/writing/#/post/id=1824&category=historia",
   },
   {
     title: "Wireframes: de la idea al diseño implementado",
@@ -634,12 +658,12 @@ export const certificates_es = [
 export const resume_urls_es = [
   {
     name: "Currículum ESP PDF",
-    link: "https://juanfalibene.com/resume/downloads/Juan_Ignacio_Falibene_CV_2026.pdf",
+    link: "https://juanfalibene.com/resume/downloads/Juan_Ignacio_Falibene_CV_2027.pdf",
     action: "Descargar",
   },
   {
     name: "Currículum ENG PDF",
-    link: "https://juanfalibene.com/resume/downloads/Juan_Ignacio_Falibene_CV_EN_2026.pdf",
+    link: "https://juanfalibene.com/resume/downloads/Juan_Ignacio_Falibene_CV_EN_2027.pdf",
     action: "Descargar",
   },
   {

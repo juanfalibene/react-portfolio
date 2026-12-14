@@ -6,7 +6,7 @@ export const works = [
     category: "Astro & Scroll-Driven UI",
     tags: ["Astro", "Scroll-Driven", "UI/UX", "WPO", "AI-Augmented"],
     cover: "./img/projects/lp_yapas.webp",
-    link: "https://yapasblend.com/",
+    link: "https://yapasblends.com/",
     class: "full wide yapas-cover",
     blog_link: "",
   },
@@ -110,6 +110,29 @@ export const works = [
 // Projects
 export const projects = [
   {
+    title: "DJ Links",
+    subtitle: "WP Full Site Editing Demo",
+    category: "WordPress FSE & Full-Stack",
+    description:
+      "Bio-link and audio portfolio platform for DJs built from scratch with WordPress Full Site Editing (FSE) and a custom plugin. It centralizes SoundCloud, Mixcloud, and YouTube sets into a persistent global player that plays uninterrupted during navigation, featuring customizable profiles with dynamic palettes, an event dates manager, and real-time search. The project was audited and refined through multi-agent orchestration in Antigravity (/swarm), tested end-to-end with Playwright, and published as a free interactive demo on WordPress Playground.",
+    tags: [
+      "WordPress FSE",
+      "PHP 8.2",
+      "JavaScript",
+      "SPA Navigation",
+      "Playwright E2E",
+      "SEO & JSON-LD",
+      "WCAG 2.1 AA",
+      "WordPress Playground",
+    ],
+    cover: "./img/projects/dj-links.webp",
+    link: "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/juanfalibene/dj-links/main/blueprint.json",
+    github_link: "https://github.com/juanfalibene/dj-links",
+    blog_link:
+      "https://blog.juanfalibene.com/dj-links-como-construi-una-plataforma-bio-link-para-djs-con-wordpress-fse-ia-antigravity-y-wordpress-playground/",
+    class: "full wide",
+  },
+  {
     title: "Discava!",
     subtitle: "Vinyl Search APP",
     category: "Front End Development",
@@ -142,7 +165,7 @@ export const projects = [
       "HTML5",
       "SEO",
     ],
-    cover: "./img/projects/project_blog_writing.webp",
+    cover: "./img/projects/writing_cover.webp",
     link: "https://juanfalibene.com/writing",
     class: "half square-wide",
     blog_link:
@@ -166,7 +189,7 @@ export const projects = [
       "GitHub Actions",
       "Python",
     ],
-    cover: "./img/projects/project-wp-theme-dev.webp",
+    cover: "./img/projects/dev_tree_cover.webp",
     link: "https://links.juanfalibene.com/",
     class: "half square-wide",
     github_link: "https://github.com/juanfalibene/web-dev-tree",
@@ -178,7 +201,7 @@ export const projects = [
     subtitle: "AI App",
     category: "AI vibe coding",
     tags: ["React.js", "CSS3", "JS Vanilla", "HTML5"],
-    cover: "./img/projects/calitrack_mobile.webp",
+    cover: "./img/projects/calitrack_cover.webp",
     link: "https://jf-calitrack.lovable.app/",
     blog_link:
       "https://juanfalibene.com/writing/#/post/id=1909&category=idea-de-proyecto",
@@ -216,7 +239,7 @@ export const projects = [
     subtitle: "Collection",
     category: "Front End Development",
     tags: ["JS Vanilla", "React", "CSS3", "HTML5"],
-    cover: "./img/projects/song_of_the_day_app.webp",
+    cover: "./img/projects/simple_projects_cover.webp",
     link: "https://juanfalibene.com/writing/#/challenges",
     github_link: "https://github.com/juanfalibene/",
     class: "half square-wide",
@@ -323,7 +346,7 @@ export const about = [
     bio_story:
       "I got into development through a mix of self-teaching and working alongside agencies and individual clients. If you're curious, I wrote about my background in my <a href='https://juanfalibene.com/writing/#/post/id=522&category=historia' target='_blank' rel='noopener noreferrer'>story on the blog</a>.",
     bio_excerpt:
-      "With 6+ years building for brands, design studios, and agencies, I bridge visual craft, UX/UI, and front-end execution—from high-impact landings in Astro and React to custom WordPress & WooCommerce platforms. I integrate AI-assisted workflows to move fast without sacrificing code quality, SEO, or performance.",
+      "With 6+ years building for brands, design studios, and agencies, I bridge visual craft, UX/UI, and front-end execution, from high-impact landings in Astro and React to custom WordPress & WooCommerce platforms. I integrate AI-assisted workflows to move fast without sacrificing code quality, SEO, or performance.",
     bio_values:
       "Technical criteria over quick fixes. Every project has its own stack and its own constraints. I don't push a single tool; I focus on understanding what's already there, building solid solutions, improving performance, and making sure the platform can actually scale.",
     bio: "My <a href='https://juanfalibene.com/writing/#/post/id=522&category=historia' target='_blank' rel='noopener noreferrer'>path</a> has been a combination of formal education and self-taught learning, growing alongside agencies and individual clients. I enjoy collaborating through every phase of a project, always looking for the right balance between creativity, performance, and what the client actually needs.",
@@ -334,7 +357,7 @@ export const section_description = [
   {
     section: "Works",
     description:
-      "Client-facing websites, e-commerce platforms, and custom landings built over the past 6+ years—from custom WordPress & WooCommerce builds to modern front-end architectures with Astro, React, and CSS3, focused on brand, UX, and performance.",
+      "Client-facing websites, e-commerce platforms, and custom landings built over the past 6+ years, from custom WordPress & WooCommerce builds to modern front-end architectures with Astro, React, and CSS3, focused on brand, UX, and performance.",
   },
   {
     section: "Blog",
@@ -351,7 +374,7 @@ export const section_description = [
 // Hero Content
 export const hero_content = {
   headline: "Front-End & Web Developer for Marketing, Brand & Digital Product teams.",
-  subtitle: "I bridge design, UX/UI, and clean code (HTML, CSS, JS/React, Astro, WordPress) to ship high-impact websites, campaigns, and web apps—combining visual craft, technical criteria, and AI-augmented workflows.",
+  subtitle: "I bridge design, UX/UI, and clean code (HTML, CSS, JS/React, Astro, WordPress) to ship high-impact websites, campaigns, and web apps, combining visual craft, technical criteria, and AI-augmented workflows.",
   manifesto: "Technical criteria over quick fixes. Every project has its own stack and constraints. I don't push a single tool. I focus on understanding what's already in place, whether it's a page builder, a custom theme, or a block-based setup, to build reliable solutions, improve performance, and make sure the platform can grow.",
 };
 
@@ -376,7 +399,7 @@ export const services_list = [
   {
     id: 3,
     title: "AI-Augmented Workflows & Automation",
-    description: "Rapid prototyping, static site migrations, and editorial/content automation using AI-assisted workflows (Antigravity, Gemini, custom scripts)—accelerating delivery without sacrificing code quality or brand taste.",
+    description: "Rapid prototyping, static site migrations, and editorial/content automation using AI-assisted workflows (Antigravity, Gemini, custom scripts), accelerating delivery without sacrificing code quality or brand taste.",
   },
   {
     id: 4,
@@ -391,7 +414,7 @@ export const services_list = [
   {
     id: 6,
     title: "Technical Audits & Troubleshooting",
-    description: "In-depth diagnosis of site speed, plugin/theme architecture, and security risks—plus targeted intervention to resolve critical errors, update breakages, or technical debt.",
+    description: "In-depth diagnosis of site speed, plugin/theme architecture, and security risks, plus targeted intervention to resolve critical errors, update breakages, or technical debt.",
   },
   {
     id: 7,
@@ -412,9 +435,9 @@ export const recruiter_bento = {
     { value: "6+", label: "Years shipping web projects" },
     { value: "75+", label: "Projects delivered" },
   ],
-  valueTitle: "Design + Marketing + Clean Code",
+  valueTitle: "Design, Marketing & Clean Engineering",
   valueDescription:
-    "I bridge UX/UI taste, marketing language, and solid front-end execution—turning briefings or Figma files into fast, SEO-ready pages without friction.",
+    "I connect visual craft, UX/UI criteria, and business goals with reliable front-end development. From campaign landings and e-commerce to custom web apps, I turn ideas or design systems into fast, accessible, SEO-ready products built to scale.",
   stackTitle: "Core Stack & AI Workflow",
   stackTags: [
     "HTML5 / CSS3",
@@ -430,7 +453,7 @@ export const recruiter_bento = {
 // Client Fit
 export const client_fit = {
   bestFit: [
-    "Marketing, Brand, or Digital Product teams looking for a front-end & web developer who speaks their language—bridging visual craft, UX/UI, and fast, reliable execution.",
+    "Marketing, Brand, or Digital Product teams looking for a front-end & web developer who speaks their language, bridging visual craft, UX/UI, and fast, reliable execution.",
     "Design and marketing agencies looking for a senior technical partner who can take on development, support, or troubleshooting for their clients.",
     "Businesses with live sites (page builders, custom themes, or native blocks) running into performance problems, update breakages, or technical walls.",
     "Teams needing custom PHP/JS features or seamless API/CRM integrations.",
@@ -450,7 +473,7 @@ export const faqs = [
   },
   {
     question: "How do you integrate AI into your workflow, and why is technical criteria still essential?",
-    answer: "AI is already part of my daily workflow (Antigravity, Gemini, custom scripts) to prototype faster, build modern landings in Astro, and automate repetitive tasks. Generating code fast doesn't automatically mean you get an accessible, performant, and on-brand platform—UX/UI taste, clean architecture, WPO, and accountability for production are still what make the difference.",
+    answer: "AI is already part of my daily workflow (Antigravity, Gemini, custom scripts) to prototype faster, build modern landings in Astro, and automate repetitive tasks. Generating code fast doesn't automatically mean you get an accessible, performant, and on-brand platform. UX/UI taste, clean architecture, WPO, and accountability for production are still what make the difference.",
   },
   {
     question: "How do you collaborate with Marketing, Design, and Product teams?",
@@ -458,14 +481,14 @@ export const faqs = [
   },
   {
     question: "Which stack do you recommend: Astro, React, custom WordPress, or page builders?",
-    answer: "It depends on the goal. For high-conversion landings and editorial/static sites where speed and low maintenance matter, I lean toward Astro or React with modern CSS. For content-heavy sites or e-commerce, custom WordPress (native FSE blocks, ACF, WooCommerce) is great—and if you already run Elementor or WPBakery, I can audit and optimize it without forcing a rebuild.",
+    answer: "It depends on the goal. For high-conversion landings and editorial/static sites where speed and low maintenance matter, I lean toward Astro or React with modern CSS. For content-heavy sites or e-commerce, custom WordPress (native FSE blocks, ACF, WooCommerce) is great, and if you already run Elementor or WPBakery, I can audit and optimize it without forcing a rebuild.",
   },
   {
     question: "How do you prevent plugin accumulation and quick fixes from causing technical debt?",
     answer: "Piling up quick fixes and unvetted plugins is the main reason sites get slow and unstable. I look for the root cause, swap out bloated dependencies for clean native code, and test every update in an isolated Staging environment with automated rollbacks.",
   },
   {
-    question: "How can we start a conversation—either for a role or a project?",
+    question: "How can we start a conversation, either for a role or a project?",
     answer: "You can reach out via the Contact page or book a quick 30-minute call. Whether it's an interview for an internal role or scoping a web project/audit, we can review your needs and see if there's a strong fit.",
   },
   {
@@ -479,6 +502,11 @@ export const faqs = [
 ];
 // Blog Links
 export const blog_links = [
+  {
+    title:
+      "DJ Links, a bio-link platform for DJs built with WordPress FSE, Antigravity AI, and WordPress Playground",
+    link: "https://blog.juanfalibene.com/dj-links-como-construi-una-plataforma-bio-link-para-djs-con-wordpress-fse-ia-antigravity-y-wordpress-playground/",
+  },
   {
     title:
       "Closing Web Dev Tree: From Database-Backed WordPress to a Static Site with a Weekly Bot",
@@ -512,10 +540,6 @@ export const blog_links = [
   {
     title: "Vibe Coding Test with Lovable App: Calitrack",
     link: "https://juanfalibene.com/writing/#/post/id=1909&category=idea-de-proyecto",
-  },
-  {
-    title: "2025 Web Resume",
-    link: "https://juanfalibene.com/writing/#/post/id=1824&category=historia",
   },
   {
     title: "Wireframes: from idea to fully implemented design",
@@ -642,12 +666,12 @@ export const certificates = [
 export const resume_urls = [
   {
     name: "Resume ESP PDF",
-    link: "https://juanfalibene.com/resume/downloads/Juan_Ignacio_Falibene_CV_2026.pdf",
+    link: "https://juanfalibene.com/resume/downloads/Juan_Ignacio_Falibene_CV_2027.pdf",
     action: "Download",
   },
   {
     name: "Resume ENG PDF",
-    link: "https://juanfalibene.com/resume/downloads/Juan_Ignacio_Falibene_CV_EN_2026.pdf",
+    link: "https://juanfalibene.com/resume/downloads/Juan_Ignacio_Falibene_CV_EN_2027.pdf",
     action: "Download",
   },
   {
