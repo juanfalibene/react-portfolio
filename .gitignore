@@ -4,6 +4,8 @@ dist/
 .cache/
 *.log
 .DS_Store
+**/.DS_Store
+resume/
 .env
 download.pdf
 www.juanfalibene.com-*
