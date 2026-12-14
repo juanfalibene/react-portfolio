@@ -162,7 +162,6 @@ export default function Footer() {
                     height='15'
                     loading='lazy'
                   />{" "}
-                  +{" "}
                   <img
                     src='/img/skills/gemini.svg'
                     alt='Gemini AI'

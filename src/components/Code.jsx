@@ -146,7 +146,7 @@ const Code = () => {
         Math.min(
           maxWidth,
           resizeStartRef.current.startWidth +
-            (moveEvent.clientX - resizeStartRef.current.startX)
+          (moveEvent.clientX - resizeStartRef.current.startX)
         )
       );
       const nextHeight = Math.max(
@@ -154,7 +154,7 @@ const Code = () => {
         Math.min(
           maxHeight,
           resizeStartRef.current.startHeight +
-            (moveEvent.clientY - resizeStartRef.current.startY)
+          (moveEvent.clientY - resizeStartRef.current.startY)
         )
       );
       setSize({ width: nextWidth, height: nextHeight });
@@ -176,17 +176,16 @@ const Code = () => {
     <div className='hero-data' id='update'>
       <div
         ref={modalRef}
-        className={`hero-update-modal hero-update-modal--draggable ${
-          isDragging ? "is-dragging" : ""
-        } ${isResizing ? "is-resizing" : ""}`}
+        className={`hero-update-modal hero-update-modal--draggable ${isDragging ? "is-dragging" : ""
+          } ${isResizing ? "is-resizing" : ""}`}
         style={{
           transform: `translate3d(${position.x}px, ${position.y}px, 0)`,
           ...(size
             ? {
-                width: `${size.width}px`,
-                maxWidth: `${size.width}px`,
-                height: `${size.height}px`,
-              }
+              width: `${size.width}px`,
+              maxWidth: `${size.width}px`,
+              height: `${size.height}px`,
+            }
             : {}),
         }}
         onPointerDown={handlePointerDown}
@@ -271,7 +270,7 @@ const Code = () => {
                 rel='noreferrer noopener'
                 className='next-value number-archive'
               >
-                <mark className='number-mark'>76</mark>
+                <mark className='number-mark'>77</mark>
               </a>
             </span>
             <span className='prop'>
@@ -286,7 +285,7 @@ const Code = () => {
             </span>
             <span className='prop'>
               lastUpdate:{" "}
-              <mark className='date-mark next-value'>"08-12-2026"</mark>
+              <mark className='date-mark next-value'>"14-12-2026"</mark>
             </span>
             <span className='operator'>{`}`}</span>
           </pre>
